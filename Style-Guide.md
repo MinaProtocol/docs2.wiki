@@ -2,6 +2,8 @@
 
 * `MINA` is the token. `Mina` is the network.
 * Capitalize `SNAPP` entirely and lowercase `SNAPPs`
+* Delegate and staking are the same thing, so we will use "Delegate (Stake)"
+* 
 
 ### Warning Messages
 
