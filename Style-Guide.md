@@ -1,6 +1,7 @@
 ### Semantics
 
 * `MINA` is the token. `Mina` is the network.
+* Capitalize 'SNAPP' entirely and lowercase 'SNAPPs'
 
 ### Warning Messages
 
