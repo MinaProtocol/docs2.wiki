@@ -7,7 +7,7 @@ The following presents the preferred usage of a few of the more commonly used Mi
 * Delegate and staking are the same thing. We can use `Delegate (Stake)`
 * Use and capitlize `Keypair`, not "key-pair" or "keypair"
 * Capitalize `Public Key` and `Private Key`: \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "to generate a Keypair, which consists of a Public Key and a Private Key."
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "to generate a Keypair, which consists of a Public Key and a Private Key." \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "there are two supported tools for generating keypairs... a tool for validating that your private key is created properly."
 * Use `Mainnet` and `Devnet`, not "Main Net" or "DevNet"
 
