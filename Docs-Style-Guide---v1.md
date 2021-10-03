@@ -5,8 +5,8 @@ The following presents the preferred usage of a few of the more commonly used Mi
 * `MINA` is the token. `Mina` is the network.
 * Capitalize `SNAPP` entirely ex. SNAPPs, SNAPP developers
 * Delegate and staking are the same thing. We can use `Delegate (Stake)`
-* Use `keypair`, not `key-pair`
-* Use `Mainnet` and `Devnet`, not `Main Net` or `DevNet`
+* Use `keypair`, not "key-pair"
+* Use `Mainnet` and `Devnet`, not "Main Net" or "DevNet"
 
 ### Phrases (Diction)
 * "Generate a keypair"
