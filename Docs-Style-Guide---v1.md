@@ -6,10 +6,12 @@ The following presents the preferred usage of a few of the more commonly used Mi
 * Capitalize `SNAPP` entirely ex. SNAPPs, SNAPP developers
 * Delegate and staking are the same thing. We can use `Delegate (Stake)`
 * Use `keypair`, not `key-pair`
+* Use `Mainnet` and `Devnet`, not `Main Net` or `DevNet`
 
 ### Phrases (Diction)
-* Generate a keypair
-* Setting up a Mina node
+* "Generate a keypair"
+* "Setting up a Mina node"
+* 
 
 
 ### Warning Messages
