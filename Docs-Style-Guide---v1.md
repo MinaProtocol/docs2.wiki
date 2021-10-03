@@ -3,8 +3,8 @@
 The following presents the preferred usage of a few of the more commonly used Mina terms.
 
 * `MINA` is the token. `Mina` is the network.
-* Capitalize `SNAPP` entirely ex. `SNAPPs` `SNAPP developers`
-* Delegate and staking are the same thing, so we will use "Delegate (Stake)"
+* Capitalize `SNAPP` entirely ex. SNAPPs, SNAPP developers
+* Delegate and staking are the same thing. We can use `Delegate (Stake)`
 * 
 
 ### Warning Messages
