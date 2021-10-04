@@ -27,4 +27,9 @@ The following is the preferred usage of common terms:
 
 * Danger (red) should be used for security warnings. For example, where failure to take x action could result in a security vulnerability (loss of funds, XSS attack, etc). E.g. "Always validate user-provided data to prevent XSS attacks". 
 
-  ![](https://i.ibb.co/56ts091/68747470733a2f2f692e6962622e636f2f4c6e78567737762f.png)
+  ![danger](https://i.ibb.co/PMtTgXb/Screen-Shot-2021-10-04-at-6-22-43-PM.png)
+  ![caution](https://i.ibb.co/2Fwv7jN/Screen-Shot-2021-10-04-at-6-22-50-PM.png)
+  ![info](https://i.ibb.co/7zY6prk/Screen-Shot-2021-10-04-at-6-22-58-PM.png)
+  ![tip](https://i.ibb.co/XkfWCNc/Screen-Shot-2021-10-04-at-6-23-09-PM.png)
+
+  [syntax to use](https://docusaurus.io/docs/markdown-features/admonitions#)
