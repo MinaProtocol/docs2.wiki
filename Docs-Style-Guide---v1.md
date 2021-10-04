@@ -4,7 +4,9 @@ The following presents the preferred usage of a few of the more commonly used Mi
 
 * `MINA` is the token. `Mina` is the network.
 * Use `SNAPP` (singular) or `SNAPPs` (plural). Not Snapp, SNAPPS, etc.
+* `zk-SNARK` & `zk-SNARKs`. Not zk-snarks, etc.
 * Use `Mainnet`, `Devnet`, `Testnet`. Not "Main Net", "DevNet", etc.
+* 
 * Delegate and staking are the same thing. We can use `Delegate (Stake)`
 * Use and capitlize `Keypair`, not "key-pair" or "keypair"
 * Capitalize `Public Key` and `Private Key`: \
@@ -16,6 +18,10 @@ The following presents the preferred usage of a few of the more commonly used Mi
 * "Setting up a Mina node"
 * 
 
+### Sidebar Capitalization
+
+- Use Title Case--e.g. `About Mina`, `Protocol Architecture`, etc.
+- Use sentence casing for phrases--e.g. `How to use a SNAPP`, `Install a wallet`, etc.
 
 ### Call Outs
 
