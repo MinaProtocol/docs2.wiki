@@ -1,15 +1,15 @@
-### Vocabulary
+### Terminology
 
-The following presents the preferred usage of a few of the more commonly used Mina terms.
+The following presents the preferred usage of a few of the more commonly used Mina terms:
 
 * `MINA` is the token. `Mina` is the network.
-* Capitalize `SNAPP` entirely ex. SNAPPs, SNAPP developers
+* Use `SNAPP` (singular) or `SNAPPs` (plural). Not Snapp, SNAPPS, etc.
+* Use `Mainnet`, `Devnet`, `Testnet`. Not "Main Net", "DevNet", etc.
 * Delegate and staking are the same thing. We can use `Delegate (Stake)`
 * Use and capitlize `Keypair`, not "key-pair" or "keypair"
 * Capitalize `Public Key` and `Private Key`: \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "To generate a Keypair, which consists of a Public Key and a Private Key." \
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "There are two supported tools for generating keypairs... a tool for validating that your private key is created properly."
-* Use `Mainnet` and `Devnet`, not "Main Net" or "DevNet"
 
 ### Phrases (Diction)
 * "Generate a keypair"
@@ -17,8 +17,8 @@ The following presents the preferred usage of a few of the more commonly used Mi
 * 
 
 
-### Warning Messages
+### Call Outs
 
-Danger(Red) should be user for major security warnings
+* Danger (red) should be used for security warnings. For example, where failure to take x action could result in a security vulnerability (loss of funds, XSS attack, etc). E.g. "Always validate user-provided data to prevent XSS attacks". 
 
-![](https://i.ibb.co/LnxVw7v/Screen-Shot-2021-10-01-at-3-39-58-PM.png)
+  ![](https://i.ibb.co/LnxVw7v/Screen-Shot-2021-10-01-at-3-39-58-PM.png)
