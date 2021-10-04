@@ -1,6 +1,6 @@
 ### Terminology
 
-The following presents the preferred usage of a few of the more commonly used Mina terms:
+The following is the preferred usage of common terms:
 
 * `MINA` is the token. `Mina` is the network.
 * Use `SNAPP` (singular) or `SNAPPs` (plural). Not Snapp, SNAPPS, etc.
@@ -27,4 +27,4 @@ The following presents the preferred usage of a few of the more commonly used Mi
 
 * Danger (red) should be used for security warnings. For example, where failure to take x action could result in a security vulnerability (loss of funds, XSS attack, etc). E.g. "Always validate user-provided data to prevent XSS attacks". 
 
-  ![](https://i.ibb.co/LnxVw7v/Screen-Shot-2021-10-01-at-3-39-58-PM.png)
+  ![](https://i.ibb.co/56ts091/68747470733a2f2f692e6962622e636f2f4c6e78567737762f.png)
