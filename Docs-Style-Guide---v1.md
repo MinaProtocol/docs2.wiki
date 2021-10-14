@@ -6,12 +6,8 @@ The following is the preferred usage of common terms:
 * Use `SNAPP` (singular) or `SNAPPs` (plural). Not Snapp, SNAPPS, etc.
 * `zk-SNARK` & `zk-SNARKs`. Not zk-snarks, etc.
 * Use `Mainnet`, `Devnet`, `Testnet`. Not "Main Net", "DevNet", etc.
-* 
-* Delegate and staking are the same thing. We can use `Delegate (Stake)`
-* Use and capitlize `Keypair`, not "key-pair" or "keypair"
-* Capitalize `Public Key` and `Private Key`: \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "To generate a Keypair, which consists of a Public Key and a Private Key." \
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "There are two supported tools for generating keypairs... a tool for validating that your private key is created properly."
+* Use `public key` or `private key`. Not "secret key".
+* Use `key pair` or `public/private key pair`. Not "keypair", "key-pair", etc.
 
 ### Phrases (Diction)
 * "Generate a keypair"
