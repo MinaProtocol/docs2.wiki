@@ -27,5 +27,6 @@ The following is the preferred usage of common terms:
   ![caution](https://i.ibb.co/2Fwv7jN/Screen-Shot-2021-10-04-at-6-22-50-PM.png)
   ![info](https://i.ibb.co/7zY6prk/Screen-Shot-2021-10-04-at-6-22-58-PM.png)
   ![tip](https://i.ibb.co/XkfWCNc/Screen-Shot-2021-10-04-at-6-23-09-PM.png)
+  ![note](https://i.ibb.co/zb6vv1s/Screen-Shot-2021-10-18-at-11-09-50-AM.png)
 
   [syntax to use](https://docusaurus.io/docs/markdown-features/admonitions#)
