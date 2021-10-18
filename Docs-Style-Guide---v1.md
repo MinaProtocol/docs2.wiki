@@ -31,4 +31,4 @@ The following is the preferred usage of common terms:
 
   [syntax to use](https://docusaurus.io/docs/markdown-features/admonitions#)
 
-Info --> Limitations
+Info --> Limitations / must know information
