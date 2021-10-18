@@ -30,3 +30,5 @@ The following is the preferred usage of common terms:
   ![note](https://i.ibb.co/zb6vv1s/Screen-Shot-2021-10-18-at-11-09-50-AM.png)
 
   [syntax to use](https://docusaurus.io/docs/markdown-features/admonitions#)
+
+Info --> Limitations
