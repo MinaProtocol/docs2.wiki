@@ -19,7 +19,7 @@ The following is the preferred usage of common terms:
 - Use Title Case--e.g. `About Mina`, `Protocol Architecture`, etc.
 - Use sentence casing for phrases--e.g. `How to use a SNAPP`, `Install a wallet`, etc.
 
-### Call Outs
+### [Call Outs](https://docusaurus.io/docs/next/markdown-features/admonitions)
 
 * Danger (red) should be used for security warnings. For example, where failure to take x action could result in a security vulnerability (loss of funds, XSS attack, etc). E.g. "Always validate user-provided data to prevent XSS attacks". 
 
