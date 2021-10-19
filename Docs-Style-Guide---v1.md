@@ -8,11 +8,11 @@ The following is the preferred usage of common terms:
 * Use `Mainnet`, `Devnet`, `Testnet`. Not "Main Net", "DevNet", etc.
 * Use `public key` or `private key`. Not "secret key".
 * Use `key pair` or `public/private key pair`. Not "keypair", "key-pair", etc.
+* Use `proof of stake`. Not "proof-of-stake", "Proof of Stake", etc.
 
 ### Phrases (Diction)
 * "Generate a keypair"
 * "Setting up a Mina node"
-* 
 
 ### Sidebar Capitalization
 
