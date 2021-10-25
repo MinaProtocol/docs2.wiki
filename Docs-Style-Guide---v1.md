@@ -12,6 +12,7 @@ The following is the preferred usage of common terms:
 * Use `Snapp` (singular) or `Snapps` (plural). Not SNAPP, SNAPPS, SNAPPs, etc.
 * Use `Snapp CLI`. Not "snapp CLI", etc.
 * Use `SnarkyJS`. Not "snarkyJS", etc.
+* Use `smart contract` to refer to the code written with SnarkyJS consisting of both the prover & verifier methods. Use `Snapp` to refer to the UI + the smart contract.
 
 ### Phrases (Diction)
 * "Generate a keypair"
