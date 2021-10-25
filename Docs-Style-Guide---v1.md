@@ -3,13 +3,15 @@
 The following is the preferred usage of common terms:
 
 * `MINA` is the token. `Mina` is the network.
-* Use `Snapp` (singular) or `Snapps` (plural). Not SNAPP, SNAPPS, SNAPPs, etc.
+
 * `zk-SNARK` & `zk-SNARKs`. Not zk-snarks, etc.
 * Use `Mainnet`, `Devnet`, `Testnet`. Not "Main Net", "DevNet", etc.
 * Use `public key` or `private key`. Not "secret key".
 * Use `key pair` or `public/private key pair`. Not "keypair", "key-pair", etc.
 * Use `proof of stake`. Not "proof-of-stake", "Proof of Stake", etc.
-* Use `SnarkyJS`. Not "snarkyJS"
+* Use `Snapp` (singular) or `Snapps` (plural). Not SNAPP, SNAPPS, SNAPPs, etc.
+* Use `Snapp CLI`. Not "snapp CLI", etc.
+* Use `SnarkyJS`. Not "snarkyJS", etc.
 
 ### Phrases (Diction)
 * "Generate a keypair"
