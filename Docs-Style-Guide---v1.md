@@ -17,6 +17,8 @@ The following is the preferred usage of common terms:
 ### Glossary terms to discuss:
 
 * Account - we need to specify what an account contains 
+* Keypair - needs to add space between key and pair
+
 
 ### Phrases (Diction)
 * "Generate a keypair"
