@@ -14,6 +14,10 @@ The following is the preferred usage of common terms:
 * Use `SnarkyJS`. Not "snarkyJS", etc.
 * Use `smart contract` to refer to the code written with SnarkyJS consisting of both the prover & verifier methods. Use `Snapp` to refer to the UI + the smart contract.
 
+### Glossary terms to discuss:
+
+* Account - we need to specify what an account contains 
+
 ### Phrases (Diction)
 * "Generate a keypair"
 * "Setting up a Mina node"
