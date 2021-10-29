@@ -18,7 +18,7 @@ The following is the preferred usage of common terms:
 
 * Account - we need to specify what an account contains 
 * Keypair - needs to add space between key and pair
-
+* Zero-knowledge-based or Zero-knowledge based 
 
 ### Phrases (Diction)
 * "Generate a keypair"
