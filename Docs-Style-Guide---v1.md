@@ -15,6 +15,7 @@ The following is the preferred usage of common terms:
 * Use `smart contract` to refer to the code written with SnarkyJS consisting of both the prover & verifier methods. Use `Snapp` to refer to the UI + the smart contract.
 * Use `Prover` to describe the user who executes the `Prover Function` — do not use Prover to describer Prover Function
 * Use `Mina`, not Verifier, to describe what executes the `Verifier Function` — do not use Verifier to describer Verifier Function
+* Use `Merkle tree`, not `merkle tree` or `Merkle Tree`
 
 ### Glossary terms to discuss:
 
