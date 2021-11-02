@@ -13,6 +13,8 @@ The following is the preferred usage of common terms:
 * Use `Snapp CLI`. Not "snapp CLI", etc.
 * Use `SnarkyJS`. Not "snarkyJS", etc.
 * Use `smart contract` to refer to the code written with SnarkyJS consisting of both the prover & verifier methods. Use `Snapp` to refer to the UI + the smart contract.
+* Use 'Prover' to describe the user who executes the 'Prover Function'
+* Use 'Mina', not Verifier, to describe what executes the 'Verifier Function'
 
 ### Glossary terms to discuss:
 
