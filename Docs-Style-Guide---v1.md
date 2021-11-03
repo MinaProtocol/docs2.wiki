@@ -13,9 +13,10 @@ The following is the preferred usage of common terms:
 * Use `Snapp CLI`. Not "snapp CLI", etc.
 * Use `SnarkyJS`. Not "snarkyJS", etc.
 * Use `smart contract` to refer to the code written with SnarkyJS consisting of both the prover & verifier methods. Use `Snapp` to refer to the UI + the smart contract.
-* Use `Prover` to describe the user who executes the `Prover Function` — do not use Prover to describer Prover Function
-* Use `Mina`, not Verifier, to describe what executes the `Verifier Function` — do not use Verifier to describer Verifier Function
-* Use `Merkle tree`, not "merkle tree" or "Merkle Tree"
+* Use `prover function`, not "prover". The latter refers to the entity who executes that function.
+* Use `verifier function`, not "verifier". The latter refers to the entity who executes that function; unless you're referring to the Mina protocol, then say "Mina" not "verifier".
+* Use `Merkle tree`, not "merkle tree" or "Merkle Tree".
+* Use `Merkle mountain range`, not "merkle mountain range" or "Merkle Mountain Range".
 
 ### Glossary terms to discuss:
 
@@ -39,7 +40,6 @@ The following is the preferred usage of common terms:
   ![danger](https://i.ibb.co/PMtTgXb/Screen-Shot-2021-10-04-at-6-22-43-PM.png)
   ![caution](https://i.ibb.co/2Fwv7jN/Screen-Shot-2021-10-04-at-6-22-50-PM.png)
 
-
 * Info is for Limitations / must know information.
 
   ![info](https://i.ibb.co/7zY6prk/Screen-Shot-2021-10-04-at-6-22-58-PM.png)
@@ -47,3 +47,7 @@ The following is the preferred usage of common terms:
   ![note](https://i.ibb.co/HHBDvZJ/Screen-Shot-2021-10-18-at-11-15-15-AM.png)
 
   [syntax to use](https://docusaurus.io/docs/markdown-features/admonitions#). The headline can be updated. The icon cannot be changed.
+
+### Graphics
+
+Graphics were created using an iPad, stylus, & _____.
