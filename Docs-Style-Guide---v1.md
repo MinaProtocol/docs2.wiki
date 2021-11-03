@@ -46,7 +46,7 @@ The following is the preferred usage of common terms:
   ![tip](https://i.ibb.co/XkfWCNc/Screen-Shot-2021-10-04-at-6-23-09-PM.png)
   ![note](https://i.ibb.co/HHBDvZJ/Screen-Shot-2021-10-18-at-11-15-15-AM.png)
 
-  [syntax to use](https://docusaurus.io/docs/markdown-features/admonitions#). The headline can be updated. The icon cannot be changed.
+  [Syntax to use](https://docusaurus.io/docs/markdown-features/admonitions#). The headline can be updated. The icon cannot be changed.
 
 ### Graphics
 
