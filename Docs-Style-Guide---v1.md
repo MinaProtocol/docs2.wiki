@@ -59,4 +59,4 @@ The following is the preferred usage of common terms:
 
 ### Graphics
 
-Graphics were created using an iPad, stylus, & _____.
+Graphics were created using an iPad, stylus, & Procreate.
