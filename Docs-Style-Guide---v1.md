@@ -3,7 +3,7 @@
 The following is the preferred usage of common terms:
 
 * `Mina` is the network. `MINA` is the token.
-* `zk-SNARK` & `zk-SNARKs`. Not zk-snarks, etc.
+* Use `zk-SNARK` & `zk-SNARKs`. Not zk-snarks, etc.
 * Use `Mainnet`, `Devnet`, `Testnet`. Not "Main Net", "DevNet", etc.
 * Use `public key` or `private key`. Not "secret key".
 * Use `key pair` or `public/private key pair`. Not "keypair", "key-pair", etc.
