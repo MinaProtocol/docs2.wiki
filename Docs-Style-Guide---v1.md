@@ -9,7 +9,7 @@ The following is the preferred usage of common terms:
 * Use `public key` or `private key`. Not "secret key".
 * Use `key pair` or `public/private key pair`. Not "keypair", "key-pair", etc.
 * Use `proof of stake`. Not "proof-of-stake", "Proof of Stake", etc.
-* Use `Snapp` (singular) or `Snapps` (plural). Not SNAPP, SNAPPS, SNAPPs, etc.
+* Use `snapp` (singular) or `snapps` (plural). Not SNAPP, SNAPPS, SNAPPs, etc. Lowercase unless in a title.
 * Use `Snapp CLI`. Not "snapp CLI", etc.
 * Use `SnarkyJS`. Not "snarkyJS", etc.
 * Use `smart contract` to refer to the code written with SnarkyJS consisting of both the prover & verifier methods. Use `Snapp` to refer to the UI + the smart contract.
