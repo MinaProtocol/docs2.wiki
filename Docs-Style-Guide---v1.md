@@ -17,7 +17,7 @@ The following is the preferred usage of common terms:
 * Use `verifier function`, not "verifier". The latter refers to the entity who executes that function; unless you're referring to the Mina protocol, then say "Mina" not "verifier".
 * Use `Merkle tree`, not "merkle tree" or "Merkle Tree".
 * Use `Merkle mountain range`, not "merkle mountain range" or "Merkle Mountain Range".
-
+* In docs, section refers to "snapp developers" and page refers to individual pages within sections. 
 ### Glossary terms to discuss:
 
 * Account - we need to specify what an account contains 
