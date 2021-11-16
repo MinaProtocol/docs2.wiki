@@ -27,6 +27,7 @@ The following is the preferred usage of common terms:
 ### Phrases (Diction)
 * "Generate a keypair"
 * "Setting up a Mina node"
+* "Within the Mina network"
 
 ### Sidebar Capitalization
 
