@@ -19,6 +19,7 @@ The following is the preferred usage of common terms:
 * Use `Merkle mountain range`, not "merkle mountain range" or "Merkle Mountain Range".
 * In docs, section refers to "snapp developers" and page refers to individual pages within sections. 
 * Constraints
+*  "Snapps Testnet" is the full Testnet name. So we can use uppercase here.
 
 ### Glossary terms to discuss:
 
