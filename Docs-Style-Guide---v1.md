@@ -57,7 +57,7 @@ The following is the preferred usage of common terms:
 
     ![tip](https://i.ibb.co/XkfWCNc/Screen-Shot-2021-10-04-at-6-23-09-PM.png)
 
-  * **Note** is unused.
+  * **Note** is used for "nice to know" information.
   
     ![note](https://i.ibb.co/HHBDvZJ/Screen-Shot-2021-10-18-at-11-15-15-AM.png)
 
