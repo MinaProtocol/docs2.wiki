@@ -7,8 +7,7 @@ The following is the preferred usage of common terms:
 * Use `Mainnet`, `Devnet`, `Testnet`. Not "Main Net", "DevNet", etc.
 * Use `public key` or `private key`. Not "secret key".
 * Use `key pair` or `public/private key pair`. Not "keypair", "key-pair", etc.
-* Use `proof of stake`. Not "proof-of-stake", "Proof of Stake", etc.
-(Note: Some content on the Mina Homepage uses "proof-of-stake" eg. https://minaprotocol.com/node-operators)
+* Use `proof of stake`. Not "proof-of-stake", "Proof of Stake", etc. Unless it preceeds another word then use, then use hyphens, e.g. `proof-of-stake consensus`.
 * Use `snapp` (singular) or `snapps` (plural). Not SNAPP, SNAPPS, SNAPPs, etc. Lowercase unless in a title.
 * Use `Snapp CLI`. Not "snapp CLI", etc.
 * Use `SnarkyJS`. Not "snarkyJS", etc.
@@ -18,23 +17,24 @@ The following is the preferred usage of common terms:
 * Use `Merkle tree`, not "merkle tree" or "Merkle Tree".
 * Use `Merkle mountain range`, not "merkle mountain range" or "Merkle Mountain Range".
 * Use `Snapps Testnet`, not "snapps Testnet", because this is the full name of that testnet.
-* Within the docs, use `section` to refer to a top-level section such "About Mina" and `page` to refer to individual pages within a section. 
-
-### Glossary terms to discuss:
-
-* Account - we need to specify what an account contains 
-* Keypair - needs to add space between key and pair
-* Zero-knowledge-based or Zero-knowledge based 
-
-### Phrases (Diction)
-* "Generate a keypair"
-* "Setting up a Mina node"
-* "Within the Mina network"
+* Within the docs, use `section` to refer to a top-level section such "About Mina". 
+* Within the docs, use `page` to refer to individual pages within a top-level section.
 
 ### Sidebar Capitalization
 
-- Use Title Case--e.g. `About Mina`, `Protocol Architecture`, etc.
-- Use sentence casing for phrases--e.g. `How to use a SNAPP`, `Install a wallet`, etc.
+- Use Title Case--e.g. `Protocol Architecture`, etc.
+- But use sentence casing for phrases--e.g. `How to use a snapp`, `Install a wallet`, etc.
+
+### Old glossary terms to discuss/update:
+
+* Keypair (sic) - we need to add space within `key pair` & update across old docs.
+* Zero-knowledge-based or Zero-knowledge based  - when to use?
+
+### Phrases (Diction)
+
+* "generate a key pair"
+* "setting up a Mina node"
+* "within the Mina network"
 
 ### Call Outs
 
