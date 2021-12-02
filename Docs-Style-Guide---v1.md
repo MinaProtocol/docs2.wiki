@@ -17,9 +17,8 @@ The following is the preferred usage of common terms:
 * Use `verifier method`, not "verifier" or "verifier function". The latter refers to the entity who executes that function; unless you're referring to the Mina protocol, then say "Mina" not "verifier".
 * Use `Merkle tree`, not "merkle tree" or "Merkle Tree".
 * Use `Merkle mountain range`, not "merkle mountain range" or "Merkle Mountain Range".
-* In docs, section refers to "snapp developers" and page refers to individual pages within sections. 
-* Constraints
-*  "Snapps Testnet" is the full Testnet name. So we can use uppercase here.
+* Use `Snapps Testnet`, not "snapps Testnet", because this is the full name of that testnet.
+* Within the docs, use `section` to refer to a top-level section such "About Mina" and `page` to refer to individual pages within a section. 
 
 ### Glossary terms to discuss:
 
