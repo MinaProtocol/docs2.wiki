@@ -30,12 +30,6 @@ The following is the preferred usage of common terms:
 * Keypair (sic) - we need to add space within `key pair` & update across old docs.
 * Zero-knowledge-based or Zero-knowledge based  - when to use?
 
-### Phrases (Diction)
-
-* "generate a key pair"
-* "setting up a Mina node"
-* "within the Mina network"
-
 ### Call Outs
 
   [Syntax to use](https://docusaurus.io/docs/markdown-features/admonitions). The headline can be updated. The icon cannot be changed.
