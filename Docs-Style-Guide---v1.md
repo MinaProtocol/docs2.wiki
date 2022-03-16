@@ -9,7 +9,7 @@ The following is the preferred usage of common terms:
 * Use `key pair` or `public/private key pair`. Not "keypair", "key-pair", etc.
 * Use `proof of stake`. Not "proof-of-stake", "Proof of Stake", etc. Unless it precedes another word then use, then use hyphens, e.g. `proof-of-stake consensus`.
 * Use `zkApp` (singular) or `zkApps` (plural). Casing for this may vary based on the context where it is used. If unsure, please ask.
-* Use `zkApp CLI` or `Mina zkApp CLI`. Not "Zkapp CLI", etc.
+* Use `zkApp CLI` or `Mina zkApp CLI`. Not "zkApp Cli", "Zkapp CLI", etc.
 * Use `SnarkyJS`. Not "snarkyJS", etc.
 * Use `smart contract` to refer to the code written with SnarkyJS. Use `zkApp` to refer to the UI + the smart contract.
 * Use `prover function`, not "prover". The latter refers to the entity who executes that function.
