@@ -16,14 +16,14 @@ The following is the preferred usage of common terms:
 * Use `verifier function`, not "verifier". The latter refers to the entity who executes that function; unless you're referring to the Mina protocol, then say "Mina" not "verifier".
 * Use `Merkle tree`, not "merkle tree" or "Merkle Tree".
 * Use `Merkle mountain range`, not "merkle mountain range" or "Merkle Mountain Range".
-* Use `Snapps Testnet`, not "snapps Testnet", because this is the full name of that testnet.
+* Use `Berkeley Testnet`, not "Berkeley testnet", etc.
 * Within the docs, use `section` to refer to a top-level section such "About Mina". 
 * Within the docs, use `page` to refer to individual pages within a top-level section.
 
 ### Sidebar Capitalization
 
 - Use Title Case--e.g. `Protocol Architecture`, etc.
-- But use sentence casing for phrases--e.g. `How to use a snapp`, `Install a wallet`, etc.
+- But use sentence casing for phrases--e.g. `How to use a zkApp`, `Install a wallet`, etc.
 
 ### Old glossary terms to discuss/update:
 
