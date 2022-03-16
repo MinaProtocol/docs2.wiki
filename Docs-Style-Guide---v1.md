@@ -7,11 +7,11 @@ The following is the preferred usage of common terms:
 * Use `Mainnet`, `Devnet`, `Testnet`. Not "Main Net", "DevNet", etc.
 * Use `public key` or `private key`. Not "secret key".
 * Use `key pair` or `public/private key pair`. Not "keypair", "key-pair", etc.
-* Use `proof of stake`. Not "proof-of-stake", "Proof of Stake", etc. Unless it preceeds another word then use, then use hyphens, e.g. `proof-of-stake consensus`.
-* Use `snapp` (singular) or `snapps` (plural). Not SNAPP, SNAPPS, SNAPPs, etc. Lowercase unless in a title.
-* Use `Snapp CLI`. Not "snapp CLI", etc.
+* Use `proof of stake`. Not "proof-of-stake", "Proof of Stake", etc. Unless it precedes another word then use, then use hyphens, e.g. `proof-of-stake consensus`.
+* Use `zkApp` (singular) or `zkApps` (plural). Casing for this may vary based on the context where it is used. If unsure, please ask.
+* Use `zkApp CLI` or `Mina zkApp CLI`. Not "Zkapp CLI", etc.
 * Use `SnarkyJS`. Not "snarkyJS", etc.
-* Use `smart contract` to refer to the code written with SnarkyJS consisting of both the prover & verifier methods. Use `Snapp` to refer to the UI + the smart contract.
+* Use `smart contract` to refer to the code written with SnarkyJS. Use `zkApp` to refer to the UI + the smart contract.
 * Use `prover function`, not "prover". The latter refers to the entity who executes that function.
 * Use `verifier function`, not "verifier". The latter refers to the entity who executes that function; unless you're referring to the Mina protocol, then say "Mina" not "verifier".
 * Use `Merkle tree`, not "merkle tree" or "Merkle Tree".
