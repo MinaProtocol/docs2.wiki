@@ -14,6 +14,10 @@ Try to avoid using **above** when referring to an example or table in a document
 
 Do not use **above** when referring to versions of the product. Use [**later**](#later) instead.
 
+## Berkeley Testnet
+
+Use **Berkeley Testnet**`. 
+
 ## Devnet
 
 Use **Devnet**, not:
@@ -21,24 +25,47 @@ Use **Devnet**, not:
 - DevNet
 - devnet
  
+## earlier
+
+Use **earlier** when talking about version numbers.
+
+Use:
+
+- In Mina zkApp CLI version 0.7.5 and earlier
+
 ## later
 
 Use **later** when talking about version numbers.
 
 Use:
 
-- In zkApp CLI 14.1 and later...
+- In SnarkyJS version 0.9.0 and later.
 
 Instead of:
 
-- In GitLab 14.1 and higher...
-- In GitLab 14.1 and above...
+- In SnarkyJS version 0.9.0 and higher...
+- In SnarkyJS version 0.9.0 and above...
+
 ## Mainnet
 
 Use **Mainnet**, not:
 
 - Main Net
 - mainnet
+
+## Merkle tree
+
+Use **Merkle tree**, instead of these (and similar) spellings:
+
+- merkle tree
+- Merkle Tree
+
+## Merkle mountain range
+
+Use **Merkle mountain range**, instead of these (and similar) spellings:
+
+- merkle mountain range
+- Merkle Mountain Range
 
 ## Mina
 
@@ -54,6 +81,10 @@ Use **Mina zkApp CLI** or **zkApp CLI**, not:
 
 - zkApp Cli
 - Zkapp CLI
+
+## page
+
+Use **page** to refer to individual pages of the documentation, such as [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs).
 
 ## proof of stake
 
@@ -72,24 +103,68 @@ Use **prover** to refer to the entity that executes the prover function.
 
 Use **prover function** to describe the function that executes the custom logic of a smart contract.
 
-
 ## private key
 
-Use **private key**, not:secret key"
-* `public/private key pair`
-* `public key`, do not use "secret key"
-* `public/private key pair`
-* `SnarkyJS`, do not use "snarkyJS"
-* `Testnet`, do not use "TestNet"
-* `zero-knowledge proof`, do not use "zero knowledge proof"
-* `zk-SNARK` and `zk-SNARKs`, do not use "zk-snarks" or other
-* `zkApp` (singular)
-* `zkApps` (plural), letter casing may vary based on the context. If unsure, please ask.
-* `zkApp CLI`, not "zkApp Cli", "Zkapp CLI"
-* `smart contract` refers to the code written with SnarkyJS; use `zkApp` to refer to the UI + the smart contract
-* `verifier function`, not "verifier" which refers to the entity that executes the verifier function. To refer to the Mina protocol, say "Mina" not "verifier".
-* `Merkle tree`, not "merkle tree" or "Merkle Tree".
-* Use `Merkle mountain range`, not "merkle mountain range" or "Merkle Mountain Range".
-* Use `Berkeley Testnet`, not "Berkeley testnet", etc.
-* Within the docs, use `section` to refer to a top-level section such "About Mina". 
-* Within the docs, use `page` to refer to individual pages within a top-level section.
+Use **private key**. Do not use secret key. 
+
+## public/private key pair
+
+## public key
+
+Use **public key**. Do not use secret key. 
+
+## public/private key pair
+
+## section
+
+Use **section** to refer to a top-level section of the documentation, such as the [About Mina](https://docs.minaprotocol.com/about-mina/) section. 
+
+## smart contract
+
+Use **smart contract** to refer to the code that is written with SnarkyJS. Use [zkApp](#zkapp) to refer to the UI + the smart contract.
+
+## SnarkyJS
+
+Use **SnarkyJS**, instead of these (and similar) spellings:
+
+- snarkyJS 
+- snarkyjs
+
+## Testnet
+
+Use **Testnet**, instead of these (and similar) spellings:
+
+- TestNet
+- testnet
+
+## zero-knowledge proof
+
+Use **zero-knowledge proof**, do not use zero knowledge proof.
+
+## zkApp
+
+Use **zkApp** (singular) and **zkApps** (plural). Letter casing may vary based on the context. If you are not, please ask.
+
+## zkApp CLI
+
+Use **zkApp CLI**, instead of these (and similar) spellings:
+
+- zkApp Cli
+- Zkapp CLI
+
+## zk-SNARK
+
+Use **zk-SNARK** (singular) and **zk-SNARKs** (plural), instead of these (and similar) spellings:
+
+- zk-snarks
+- zksnarks
+
+## verifier
+
+Use **verifier** to refer to the entity that executes the verifier function. To refer to the Mina protocol, use [Mina](#mina).
+
+## verifier function
+
+Use **verifier function** to describe the function that executes the custom logic of a smart contract.
+
+
