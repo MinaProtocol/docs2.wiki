@@ -1,25 +1,16 @@
 ### Terminology
 
-The following is the preferred usage of common terms:
+Be sure to follow the preferred usage of common terms. See the [Word List](word-list.md).
 
-* `Mina` is the network. `MINA` is the token.
-* Use `zero-knowledge proof`. Not "zero knowledge proof".
-* Use `zk-SNARK` & `zk-SNARKs`. Not "zk-snarks", etc.
-* Use `Mainnet`, `Devnet`, `Testnet`. Not "Main Net", "DevNet", etc.
-* Use `public key` or `private key`. Not "secret key".
-* Use `key pair` or `public/private key pair`. Not "keypair", "key-pair", etc.
-* Use `proof of stake`. Not "proof-of-stake", "Proof of Stake", etc. Unless it precedes another word then use, then use hyphens, e.g. `proof-of-stake consensus`.
-* Use `zkApp` (singular) or `zkApps` (plural). Casing for this may vary based on the context where it is used. If unsure, please ask.
-* Use `zkApp CLI` or `Mina zkApp CLI`. Not "zkApp Cli", "Zkapp CLI", etc.
-* Use `SnarkyJS`. Not "snarkyJS", etc.
-* Use `smart contract` to refer to the code written with SnarkyJS. Use `zkApp` to refer to the UI + the smart contract.
-* Use `prover function`, not "prover". The latter refers to the entity who executes that function.
-* Use `verifier function`, not "verifier". The latter refers to the entity who executes that function; unless you're referring to the Mina protocol, then say "Mina" not "verifier".
-* Use `Merkle tree`, not "merkle tree" or "Merkle Tree".
-* Use `Merkle mountain range`, not "merkle mountain range" or "Merkle Mountain Range".
-* Use `Berkeley Testnet`, not "Berkeley testnet", etc.
-* Within the docs, use `section` to refer to a top-level section such "About Mina". 
-* Within the docs, use `page` to refer to individual pages within a top-level section.
+In addition:
+
+The GitLab handbook contains a list of top misused terms.
+The documentation style guide includes details about language and capitalization.
+The GitLab handbook provides guidance on the use of third-party trademarks.
+For guidance not on this page, we defer to these style guides:
+
+Microsoft Style Guide
+Google Developer Documentation Style Guide### Terminology
 
 ### Sidebar Capitalization
 
