@@ -16,15 +16,8 @@ Do not use **above** when referring to versions of the product. Use [**later**](
 
 ## Berkeley Testnet
 
-Use **Berkeley Testnet**`. 
+Use **Berkeley Testnet**. 
 
-## Devnet
-
-Use **Devnet**, not:
-
-- DevNet
-- devnet
- 
 ## earlier
 
 Use **earlier** when talking about version numbers.
@@ -32,6 +25,10 @@ Use **earlier** when talking about version numbers.
 Use:
 
 - In Mina zkApp CLI version 0.7.5 and earlier
+
+## field
+
+## field type
 
 ## later
 
