@@ -30,6 +30,8 @@ Use:
 
 ## field type
 
+## key pair
+
 ## later
 
 Use **later** when talking about version numbers.
@@ -118,7 +120,7 @@ Use **section** to refer to a top-level section of the documentation, such as th
 
 ## smart contract
 
-Use **smart contract** to refer to the code that is written with SnarkyJS. Use [zkApp](#zkapp) to refer to the UI + the smart contract.
+Use **smart contract** to refer to the code that is written with SnarkyJS. To refer to the UI + the smart contract, use [zkApp](#zkapp).
 
 ## SnarkyJS
 
@@ -140,7 +142,7 @@ Use **zero-knowledge proof**, do not use zero knowledge proof.
 
 ## zkApp
 
-Use **zkApp** (singular) and **zkApps** (plural). Letter casing may vary based on the context. If you are not, please ask.
+Use **zkApp** (singular) and **zkApps** (plural) refer to the UI + the smart contract. Letter casing may vary based on the context. If you are not sure, please ask.
 
 ## zkApp CLI
 
