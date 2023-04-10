@@ -1,0 +1,165 @@
+To help ensure consistency in the technical documentation, follow these recommendations for word choices and preferred usage of common terms. 
+
+## &
+
+Do not use Latin abbreviations. Use **and** instead, unless you are documenting a UI element that uses an `&`.
+
+## above
+
+Try to avoid using **above** when referring to an example or table in a documentation page. If required, use **previous** instead. For example:
+
+- In the previous example, `assertBetween()` is used in the voting example.
+
+Do not use **above** when referring to versions of the product. Use [**later**](#later) instead.
+
+## Berkeley Testnet
+
+Use **Berkeley Testnet**. 
+
+## earlier
+
+Use **earlier** when talking about version numbers.
+
+Use:
+
+- In Mina zkApp CLI version 0.7.5 and earlier
+
+## field
+
+## field type
+
+## key pair
+
+## later
+
+Use **later** when talking about version numbers.
+
+Use:
+
+- In SnarkyJS version 0.9.0 and later.
+
+Instead of:
+
+- In SnarkyJS version 0.9.0 and higher...
+- In SnarkyJS version 0.9.0 and above...
+
+## Mainnet
+
+Use **Mainnet**, not:
+
+- Main Net
+- mainnet
+
+## Merkle tree
+
+Use **Merkle tree**, instead of these (and similar) spellings:
+
+- merkle tree
+- Merkle Tree
+
+## Merkle mountain range
+
+Use **Merkle mountain range**, instead of these (and similar) spellings:
+
+- merkle mountain range
+- Merkle Mountain Range
+
+## Mina
+
+Use **Mina** for the network.
+
+## MINA
+
+Use **MINA for the token.
+
+## Mina zkApp CLI
+
+Use **Mina zkApp CLI** or **zkApp CLI**, not:
+
+- zkApp Cli
+- Zkapp CLI
+
+## page
+
+Use **page** to refer to individual pages of the documentation, such as [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs).
+
+## proof of stake
+
+Use **proof of stake**, not:
+
+- proof-of-stake
+- Proof of Stake
+
+Use hyphens only when the term modifies the following word. For example, **proof-of-stake consensus**.
+
+## prover
+
+Use **prover** to refer to the entity that executes the prover function.
+
+## prover function
+
+Use **prover function** to describe the function that executes the custom logic of a smart contract.
+
+## private key
+
+Use **private key**. Do not use secret key. 
+
+## public/private key pair
+
+## public key
+
+Use **public key**. Do not use secret key. 
+
+## public/private key pair
+
+## section
+
+Use **section** to refer to a top-level section of the documentation, such as the [About Mina](https://docs.minaprotocol.com/about-mina/) section. 
+
+## smart contract
+
+Use **smart contract** to refer to the code that is written with SnarkyJS. To refer to the UI + the smart contract, use [zkApp](#zkapp).
+
+## SnarkyJS
+
+Use **SnarkyJS**, instead of these (and similar) spellings:
+
+- snarkyJS 
+- snarkyjs
+
+## Testnet
+
+Use **Testnet**, instead of these (and similar) spellings:
+
+- TestNet
+- testnet
+
+## zero-knowledge proof
+
+Use **zero-knowledge proof**, do not use zero knowledge proof.
+
+## zkApp
+
+Use **zkApp** (singular) and **zkApps** (plural) refer to the UI + the smart contract. Letter casing may vary based on the context. If you are not sure, please ask.
+
+## zkApp CLI
+
+Use **zkApp CLI**, instead of these (and similar) spellings:
+
+- zkApp Cli
+- Zkapp CLI
+
+## zk-SNARK
+
+Use **zk-SNARK** (singular) and **zk-SNARKs** (plural), instead of these (and similar) spellings:
+
+- zk-snarks
+- zksnarks
+
+## verifier
+
+Use **verifier** to refer to the entity that executes the verifier function. To refer to the Mina protocol, use [Mina](#mina).
+
+## verifier function
+
+Use **verifier function** to describe the function that executes the custom logic of a smart contract.
