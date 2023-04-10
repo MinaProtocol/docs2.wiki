@@ -134,9 +134,19 @@ Use **Testnet**, instead of these (and similar) spellings:
 - TestNet
 - testnet
 
+## zero-knowledge
+
+Zero-knowledge (zk) is a common noun and is capitalized only at the beginning of a sentence. In other instances, all letters are lowercase. Unless it conflicts with Mina branding, hyphenate zero-knowledge. 
+
 ## zero-knowledge proof
 
 Use **zero-knowledge proof**, do not use zero knowledge proof.
+
+## zero-knowledge protocol
+
+## zk
+
+Use lowercase **zk** acronym.
 
 ## zkApp
 
@@ -151,7 +161,9 @@ Use **zkApp CLI**, instead of these (and similar) spellings:
 
 ## zk-SNARK
 
-Use **zk-SNARK** (singular) and **zk-SNARKs** (plural), instead of these (and similar) spellings:
+Use **zk-SNARK** (singular) and **zk-SNARKs** (plural).
+
+Incorrect usage:
 
 - zk-snarks
 - zksnarks
