@@ -1,5 +1,3 @@
-# Docs Style Guide
-
 Technical docs are a way to connect with our users. Consistent, accurate, and error-free docs build trust. 
 
 In general, we use the [Google developer documentation style guide](https://developers.google.com/style) and document the exceptions here.
