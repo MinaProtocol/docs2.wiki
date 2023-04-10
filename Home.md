@@ -2,4 +2,4 @@ Technical documentation is a high-visibility interface with our community and ou
 
 Well-written docs help our users discover, understand, and use the Mina Protocol. 
 
-Use our style guidance and word list to ensure a consistent user experience.
+Use our style guidance in the [Docs Style Guide](docs-style-guide) and recommended [Word List](word-list) to ensure a consistent user experience.
