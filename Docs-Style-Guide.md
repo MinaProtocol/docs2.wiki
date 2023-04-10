@@ -11,7 +11,7 @@ For guidance not on this page, refer to these style guides:
 
 ## Terminology
 
-To ensure consistency in the documentation, be sure to follow the preferred usage of common terms. See the [Word List](word-list.md).
+To ensure consistency in the documentation, be sure to follow the preferred usage of common terms. See the [Word List](word-list).
 
 ## Sidebar Capitalization
 
