@@ -22,7 +22,7 @@ This list covers important points. For more information about topics on the page
 - [Be conversational and friendly](https://developers.google.com/style/tone) without being frivolous.
 - [Don't pre-announce anything](https://developers.google.com/style/future) in documentation.
 - In general, use [present tense](https://developers.google.com/style/tense) rather than future tense; in particular, try to avoid using will where possible.
-- [Use descriptive link text](https://developers.google.com/style/link-text).
+- [Use short descriptive link text](https://developers.google.com/style/link-text) that helps provide context for the material that you're linking to.
 - Write [timeless documentation](https://developers.google.com/style/timeless-documentation) that avoids words and phrases that anchor the documentation to a point in time or assume knowledge of prior or future products and features. Words to avoid: _now_, _new_, _soon_, _not yet_, _latest_, and _currently_.
 
 ### Language and Grammar
