@@ -1,8 +1,8 @@
-Technical docs are a way to connect with our users. Consistent, accurate, and error-free docs build trust. 
+Technical docs are a high visibility way to connect with our users. Consistent, accurate, and error-free docs build trust. 
 
 In general, we use the [Google developer documentation style guide](https://developers.google.com/style) and document the exceptions here.
 
-Our product development cycle includes creating, updating, and maintaining content. Contributions are welcome and appreciated.
+Our product development cycle includes creating, updating, and maintaining content for each feature and update. Contributions are welcome and appreciated.
 
 For guidance not on this page, refer to these style guides:
 
@@ -38,6 +38,7 @@ This list covers important points. For more information about topics on the page
 
 - [Put UI elements in bold](https://developers.google.com/style/ui-elements).
 - Enclose methods and functions in single tick marks and include the parentheses. For example, `init()` method, `add()` method.
+- Make sure that the spelling of a class name matches the spelling in the code, with capital letters and no spaces (for example, `AccountUpdates` for the 
 
 #### Sidebar Capitalization
 
