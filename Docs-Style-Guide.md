@@ -43,6 +43,8 @@ This list covers important points. For more information about topics on the page
 - Use Title Case `Protocol Architecture`
 - Use sentence case for tasks and phrases--for example, `How to use a zkApp`, `Install a wallet`
 
+Tip: Use a [Title Capitalization](https://titlecapitalize.com/) tool.
+
 ## Callouts
 
 Use this [Callout syntax](https://docusaurus.io/docs/markdown-features/admonitions). 
