@@ -12,6 +12,18 @@ Try to avoid using **above** when referring to an example or table in a document
 
 Do not use **above** when referring to versions of the product. Use [**later**](#later) instead.
 
+## accountUpdate
+
+Use `accountUpdate` when referring to the JavaScript code
+
+## AccountUpdate
+
+Use `AccountUpdate` for the class in SnarkyJS that represents account update instructions for the Mina network.
+
+## account updates
+
+Use **account updates** for writing about account updates in general. Do not form the plural of code or class literals.
+
 ## Berkeley Testnet
 
 Use **Berkeley Testnet**. 
