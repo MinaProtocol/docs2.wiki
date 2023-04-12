@@ -38,7 +38,7 @@ This list covers important points. For more information about topics on the page
 
 - [Put UI elements in bold](https://developers.google.com/style/ui-elements).
 - Enclose methods and functions in single tick marks and include the parentheses. For example, `init()` method, `add()` method.
-- Make sure that the spelling of a class name matches the spelling in the code, with capital letters and no spaces (for example, `AccountUpdates` for the 
+- Make sure that the spelling of a class name matches the spelling in the code, with capital letters and no spaces. For example, `accountUpdate: AccountUpdate;` where `accountUpdate` is for the JavaScript code and `AccountUpdate` is the class in SnarkyJS that represents account updates instructions for the Mina network.
 
 #### Sidebar Capitalization
 
