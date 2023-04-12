@@ -134,6 +134,8 @@ Use **Testnet**, instead of these (and similar) spellings:
 - TestNet
 - testnet
 
+## Web3
+
 ## zero-knowledge
 
 Zero-knowledge (zk) is a common noun and is capitalized only at the beginning of a sentence. In other instances, all letters are lowercase. Unless it conflicts with Mina branding, hyphenate zero-knowledge. 
