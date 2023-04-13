@@ -1,10 +1,14 @@
 To help ensure consistency in the technical documentation, follow these recommendations for word choices and preferred usage of common terms. 
 
-[A](#A) [B](#B) [C](#C) [D](#D) [E](#E) [F](#F) 
+[A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) 
+[H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n)
+[P](#p) [R](#r) [S](#s) [T](#t) [V](#v) [W](#w) [Z](#z)
 
 ## &
 
 Do not use Latin abbreviations. Use **and** instead, unless you are documenting a UI element that uses an `&`.
+
+# A
 
 ## above
 
@@ -26,9 +30,17 @@ Use `AccountUpdate` for the class in SnarkyJS that represents account update ins
 
 Use **account updates** for writing about account updates in general. Do not form the plural of code or class literals.
 
+# B
+
 ## Berkeley Testnet
 
 Use **Berkeley Testnet**. 
+
+# C
+
+# D
+
+# E
 
 ## earlier
 
@@ -38,11 +50,29 @@ Use:
 
 - In Mina zkApp CLI version 0.7.5 and earlier
 
+# F
+
 ## field
 
 ## field type
 
+# G
+
+# H
+
+# I
+
+# J
+
+## JavaScript
+
+If you use **JS** as the acronym, spell it out on first use.
+
+# K
+
 ## key pair
+
+# L
 
 ## later
 
@@ -56,6 +86,8 @@ Instead of:
 
 - In SnarkyJS version 0.9.0 and higher...
 - In SnarkyJS version 0.9.0 and above...
+
+# M
 
 ## Mainnet
 
@@ -93,6 +125,12 @@ Use **Mina zkApp CLI** or **zkApp CLI**, not:
 - zkApp Cli
 - Zkapp CLI
 
+# N
+
+# O
+
+# P
+
 ## page
 
 Use **page** to refer to individual pages of the documentation, such as [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs).
@@ -126,6 +164,10 @@ Use **public key**. Do not use secret key.
 
 ## public/private key pair
 
+# R
+
+# S
+
 ## section
 
 Use **section** to refer to a top-level section of the documentation, such as the [About Mina](https://docs.minaprotocol.com/about-mina/) section. 
@@ -141,6 +183,8 @@ Use **SnarkyJS**, instead of these (and similar) spellings:
 - snarkyJS 
 - snarkyjs
 
+# T
+
 ## Testnet
 
 Use **Testnet**, instead of these (and similar) spellings:
@@ -148,7 +192,25 @@ Use **Testnet**, instead of these (and similar) spellings:
 - TestNet
 - testnet
 
+## TypeScript
+
+If you use **TS** as the acronym, spell it out on first use.
+
+# V
+
+## verifier
+
+Use **verifier** to refer to the entity that executes the verifier function. To refer to the Mina protocol, use [Mina](#mina).
+
+## verifier function
+
+Use **verifier function** to describe the function that executes the custom logic of a smart contract.
+
+# W
+
 ## Web3
+
+# Z
 
 ## zero-knowledge
 
@@ -162,7 +224,7 @@ Use **zero-knowledge proof**, do not use zero knowledge proof.
 
 ## zk
 
-Use lowercase **zk** acronym.
+Use lowercase **zk** acronym for zero knowledge.
 
 ## zkApp
 
@@ -183,11 +245,3 @@ Incorrect usage:
 
 - zk-snarks
 - zksnarks
-
-## verifier
-
-Use **verifier** to refer to the entity that executes the verifier function. To refer to the Mina protocol, use [Mina](#mina).
-
-## verifier function
-
-Use **verifier function** to describe the function that executes the custom logic of a smart contract.
