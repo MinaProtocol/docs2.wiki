@@ -1,5 +1,7 @@
 To help ensure consistency in the technical documentation, follow these recommendations for word choices and preferred usage of common terms. 
 
+[A](#A) [B](#B) [C](#C) [D](#D) [E](#E) [F](#F) 
+
 ## &
 
 Do not use Latin abbreviations. Use **and** instead, unless you are documenting a UI element that uses an `&`.
