@@ -18,10 +18,6 @@ Try to avoid using **above** when referring to an example or table in a document
 
 Do not use **above** when referring to versions of the product. Use [**later**](#later) instead.
 
-## accountUpdate, accountUpdates
-
-Use `accountUpdate` and `accountUpdates` only when referring to the literal JavaScript code variables that hold one or multiple account updates. These terms are typically not used in documentation.
-
 ## AccountUpdate
 
 Use `AccountUpdate` for the class in SnarkyJS that represents account update instructions for the Mina network. Use when referring to an instance of the ` class, for example, when talking about code in a tutorial.
