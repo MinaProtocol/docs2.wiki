@@ -116,7 +116,7 @@ Use **Mina** for the network.
 
 ## MINA
 
-Use **MINA for the token.
+Use **MINA** for the token.
 
 ## Mina zkApp CLI
 
