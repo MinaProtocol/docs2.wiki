@@ -6,3 +6,5 @@ Use our style guidance to ensure a consistent user experience:
 
 - [Docs Style Guide](docs-style-guide)
 - Recommended [Word List](word-list) 
+
+Are you ready to contribute? Great! See our docs [contributing guidelines](https://github.com/o1-labs/docs2/blob/main/CONTRIBUTING.md).
