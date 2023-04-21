@@ -36,6 +36,10 @@ Use **Berkeley Testnet**.
 
 # D
 
+## Devnet
+
+A network dedicated to developers building on top of the Mina protocol.
+
 # E
 
 ## earlier
