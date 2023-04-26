@@ -1,4 +1,6 @@
-To help ensure consistency in the technical documentation, follow these recommendations for word choices and preferred usage of common terms. 
+This word list is our content guidelines that govern the terminology, voice and tone, and [style guidelines](docs-style-guide). 
+
+To help ensure consistency in the technical documentation, follow these recommendations for word choices and preferred use of common terms. 
 
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) 
 [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n)
@@ -57,6 +59,8 @@ Use:
 ## field type
 
 # G
+
+## GitHub
 
 # H
 
