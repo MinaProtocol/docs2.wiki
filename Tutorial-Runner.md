@@ -15,4 +15,13 @@ To prevent the verification when you want to show generic TypeScript code blocks
 
 <img width="610" alt="image" src="https://user-images.githubusercontent.com/10067215/234690722-57a3a3d8-85ea-48ff-b93c-5d424558e01b.png">
 
+<hr />
 
+In addition to verifying the TypeScript code, the tutorial checker can also run shell commands and check for the returned status code to be successful:
+
+- Shell fences require a `sh` syntax
+- Shell snippets require a '$' before the command to tell the tutorial runner to run the command. (It will not verify the output).
+
+For example:
+
+![image](https://user-images.githubusercontent.com/9512405/234693776-6f9eb3a5-e579-4f93-a5e4-a6ebb66d0983.png)
