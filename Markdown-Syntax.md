@@ -35,6 +35,6 @@ The built-in Docusaurus support renders the JSX in Markdown `.mdx. files as Reac
 - Code blocks use syntax highlighting for the language as defined in the code fence. For TypeScript-specific code fences in tutorials, see [Tutorial Runner](tutorial-runner).
 - Type `$` at the beginning of the command line. On the published doc, the prompt is stripped by the copy-to-clipboard action. 
 - Introduce the command and then add the command in a code fence:
-  <img width="404" alt="image" src="https://user-images.githubusercontent.com/10067215/234672565-a4d202ac-cdac-452b-abf3-87e5185a2216.png">
+<img width="404" alt="image" src="https://user-images.githubusercontent.com/10067215/234672565-a4d202ac-cdac-452b-abf3-87e5185a2216.png">
 - To include the expected output of a command, add an introduction to the results, and then add the expected output in another code fence:
-  <img width="342" alt="image" src="https://user-images.githubusercontent.com/10067215/234673074-51406db0-1a61-4816-9de3-ba476799afd8.png">
+<img width="342" alt="image" src="https://user-images.githubusercontent.com/10067215/234673074-51406db0-1a61-4816-9de3-ba476799afd8.png">
