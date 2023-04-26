@@ -1,0 +1,17 @@
+The zkApp Tutorials at [zkApp Tutorials](https://docs.minaprotocol.com/zkapps/tutorials/hello-world) use a tutorial runner to verify TypeScript code. See [tutorial-runner.ts](https://github.com/o1-labs/docs2/blob/main/scripts/tutorial-runner.ts) in GitHub.
+
+Thanks to a community member [contribution](https://github.com/o1-labs/docs2/pull/209), the tutorial checker verifies the TypeScript code in code blocks:
+
+- Code fences require `ts` syntax
+- Code fences require a valid file path to the example `.ts` file
+- Code snippets must be valid TypeScript code
+- Line numbers and command prompts (`$`) are stripped by the copy-to-clipboard action present on the published doc
+
+For example:
+<img width="310" alt="image" src="https://user-images.githubusercontent.com/10067215/234676275-9ced14c6-735d-4010-b763-9da54df7756b.png">
+
+To prevent the verification when you want to show generic TypeScript code blocks as examples of using an API, use an ignore flag:
+
+<img width="310" alt="image" src="https://user-images.githubusercontent.com/10067215/234690722-57a3a3d8-85ea-48ff-b93c-5d424558e01b.png">
+
+
