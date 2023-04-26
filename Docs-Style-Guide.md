@@ -2,7 +2,10 @@ Technical docs are a high visibility way to connect with our users. Consistent, 
 
 In general, we use the [Google developer documentation style guide](https://developers.google.com/style) and document the exceptions here.
 
-Our product development cycle includes creating, updating, and maintaining content for each feature and update. Contributions are welcome and appreciated.
+Our product development cycle includes creating, updating, and maintaining content for each feature and update. Contributions are welcome and appreciated. 
+
+- For the preferred spelling of common terms, see the [Word List](word-list).
+- For advanced Markdown syntax, see [Markdown Syntax](markdown-syntax).
 
 For guidance not on this page, refer to these style guides:
 
