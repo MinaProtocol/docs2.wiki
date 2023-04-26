@@ -40,38 +40,14 @@ This list covers important points. For more information about topics on the page
 - Enclose methods and functions in single tick marks and include the parentheses. For example, `init()` method, `add()` method.
 - Make sure that the spelling of a class name matches the spelling in the code, with capital letters and no spaces. For example, `accountUpdate: AccountUpdate;` where `accountUpdate` is for the JavaScript code and `AccountUpdate` is the class in SnarkyJS that represents account updates instructions for the Mina network.
 
+For more syntax guidance, see [Markdown Syntax](markdown-syntax).
+
 #### Sidebar Capitalization
 
 - Use Title Case `Protocol Architecture`
 - Use sentence case for tasks and phrases--for example, `How to use a zkApp`, `Install a wallet`
 
 Tip: Use a [Title Capitalization](https://titlecapitalize.com/) tool.
-
-## Callouts
-
-Use this [Callout syntax](https://docusaurus.io/docs/markdown-features/admonitions). 
-
-You can update the callout headline, but not the callout icon.
-
-* **Danger** Use for security warnings. For example, where failure to take x action can result in a security vulnerability (for example, loss of funds or XSS attack). For example, "Always validate user-provided data to prevent XSS attacks." 
-
-    ![danger](https://i.ibb.co/PMtTgXb/Screen-Shot-2021-10-04-at-6-22-43-PM.png)
-  
-* **Caution** Do not use.
-
-    ![caution](https://i.ibb.co/2Fwv7jN/Screen-Shot-2021-10-04-at-6-22-50-PM.png)
-
-* **Info** Use for limitations and "must know" information.
-  
-    ![info](https://i.ibb.co/7zY6prk/Screen-Shot-2021-10-04-at-6-22-58-PM.png)
-
-* **Note** Use for general and "nice to know" information.
-  
-    ![note](https://i.ibb.co/HHBDvZJ/Screen-Shot-2021-10-18-at-11-15-15-AM.png)
-
-* **Tip** Do not use, mostly because of the green color.
-
-    ![tip](https://i.ibb.co/XkfWCNc/Screen-Shot-2021-10-04-at-6-23-09-PM.png)
 
 ### Graphics
 
