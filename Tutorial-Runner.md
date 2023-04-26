@@ -8,10 +8,11 @@ Thanks to a community member [contribution](https://github.com/o1-labs/docs2/pul
 - Line numbers and command prompts (`$`) are stripped by the copy-to-clipboard action present on the published doc
 
 For example:
+
 <img width="310" alt="image" src="https://user-images.githubusercontent.com/10067215/234676275-9ced14c6-735d-4010-b763-9da54df7756b.png">
 
 To prevent the verification when you want to show generic TypeScript code blocks as examples of using an API, use an ignore flag:
 
-<img width="310" alt="image" src="https://user-images.githubusercontent.com/10067215/234690722-57a3a3d8-85ea-48ff-b93c-5d424558e01b.png">
+<img width="610" alt="image" src="https://user-images.githubusercontent.com/10067215/234690722-57a3a3d8-85ea-48ff-b93c-5d424558e01b.png">
 
 
