@@ -187,6 +187,14 @@ Use **SnarkyJS**, instead of these (and similar) spellings:
 - snarkyJS 
 - snarkyjs
 
+## SNARK
+
+Use SNARK all upper case when you refer to the acronym that stands for zero-knowledge succinct non-interactive argument of knowledge.
+
+## SNARK workers
+
+Use to refer to the node that produces the proof.
+
 # T
 
 ## Testnet
@@ -216,9 +224,9 @@ Use **verifier function** to describe the function that executes the custom logi
 
 # Z
 
-## zero-knowledge
+## zero knowledge
 
-Zero-knowledge (zk) is a common noun and is capitalized only at the beginning of a sentence. In other instances, all letters are lowercase. Unless it conflicts with Mina branding, hyphenate zero-knowledge. 
+Zero knowledge (zk) is a common noun and is capitalized only at the beginning of a sentence. In other instances, all letters are lowercase. Unless it conflicts with Mina branding, hyphenate zero-knowledge only when used as a modifier. 
 
 ## zero-knowledge proof
 
