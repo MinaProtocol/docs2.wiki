@@ -34,6 +34,16 @@ The built-in Docusaurus support renders the JSX in Markdown `.mdx` files as Reac
 
 To add docs, change the structure, or move docs in the navigation sidebar on the published docs website, update [sidebars.js](https://github.com/o1-labs/docs2/blob/main/sidebars.js).
 
+In some situations, it makes sense to provide a full title on the page `SnarkyJS Overview` but retain a brief title in the sidebar. 
+
+The frontmatter defines the title on the page:
+
+`title: SnarkyJS Overview`
+
+The first heading 1 in the content defines the sidebar text:
+
+`# Overview`
+
 ## Code Blocks
 
 - Code blocks use syntax highlighting for the language as defined in the code fence. For TypeScript-specific code fences in tutorials, see [Tutorial Runner](tutorial-runner).
