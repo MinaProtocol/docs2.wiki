@@ -100,6 +100,8 @@ Use **Mainnet**, not:
 - Main Net
 - mainnet
 
+## Makefile
+
 ## Merkle tree
 
 Use **Merkle tree**, instead of these (and similar) spellings:
@@ -121,6 +123,10 @@ Use **Mina** for the network.
 ## MINA
 
 Use **MINA** for the token.
+
+## Mina CLI
+
+The Mina CLI is an ordinary application that runs the entire Mina blockchain, including (but not limited to) verifying zkApp execution proofs. The Mina CLI does not execute zkApps.
 
 ## Mina zkApp CLI
 
@@ -240,7 +246,7 @@ Use lowercase **zk** acronym for zero knowledge.
 
 ## zkApp
 
-Use **zkApp** (singular) and **zkApps** (plural) refer to the UI + the smart contract. Letter casing may vary based on the context. If you are not sure, please ask.
+Use **zkApp** (singular) and **zkApps** (plural) refer to the UI + the smart contract. Letter casing may vary based on the context. If you are not sure, please ask. zkApps executed externally from the Mina blockchain in Node.js or in a user's browser, depending on their architecture.
 
 ## zkApp CLI
 
