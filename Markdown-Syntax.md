@@ -36,9 +36,12 @@ To add docs, change the structure, or move docs in the navigation sidebar on the
 
 In some situations, it makes sense to provide a full title on the page `SnarkyJS Overview` but retain a brief title in the sidebar. 
 
-The frontmatter defines the title on the page:
+In this case, the Markdown frontmatter defines the title for the sidebar and hides it on the page:
 
-`title: SnarkyJS Overview`
+`---
+title: SnarkyJS Overview
+hide_title: true
+---`
 
 The first heading 1 in the content defines the sidebar text:
 
