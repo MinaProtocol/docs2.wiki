@@ -38,10 +38,12 @@ In some situations, it makes sense to provide a full title on the page `SnarkyJS
 
 In this case, the Markdown frontmatter defines the title for the sidebar and hides it on the page:
 
-`---
+```
+---
 title: SnarkyJS Overview
 hide_title: true
----`
+---
+```
 
 The first heading 1 in the content defines the sidebar text:
 
