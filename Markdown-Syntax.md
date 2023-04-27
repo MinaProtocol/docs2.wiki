@@ -28,7 +28,11 @@ You can update the callout headline, but not the callout icon.
 
 ## Markdown and JavaScript
 
-The built-in Docusaurus support renders the JSX in Markdown `.mdx. files as React components. 
+The built-in Docusaurus support renders the JSX in Markdown `.mdx` files as React components. 
+
+## Sidebar
+
+To add docs, change the structure, or move docs in the navigation sidebar on the published docs website, update [sidebars.js](https://github.com/o1-labs/docs2/blob/main/sidebars.js).
 
 ## Code Blocks
 
