@@ -25,3 +25,12 @@ In addition to verifying the TypeScript code, the tutorial checker can also run 
 For example:
 
 ![image](https://user-images.githubusercontent.com/9512405/234693776-6f9eb3a5-e579-4f93-a5e4-a6ebb66d0983.png)
+
+<hr />
+
+If you wish to troubleshoot, you can run the tutorial runner locally by installing [act](https://github.com/nektos/act#installation) and running the following command:
+
+```sh
+act --job=<tutorial>
+# Run tutorial 1: act --job=hello-world
+```
