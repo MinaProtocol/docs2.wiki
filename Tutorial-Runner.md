@@ -2,7 +2,7 @@ The zkApp Tutorials at [zkApp Tutorials](https://docs.minaprotocol.com/zkapps/tu
 
 Thanks to a community member [contribution](https://github.com/o1-labs/docs2/pull/209), the tutorial checker verifies the TypeScript code in code blocks:
 
-- Code fences for TypeScript require `ts` syntax and a valid filename `` ```ts src/main.ts` ``
+- Code fences for TypeScript require `ts` syntax and a valid filename `` `ts src/main.ts` ``
 - Code fences require a valid file path to the example `.ts` file
 - Code snippets must be valid TypeScript code
 - Line numbers and command prompts (`$`) are stripped by the copy-to-clipboard action present on the published doc
