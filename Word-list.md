@@ -70,7 +70,7 @@ Use:
 
 ## JavaScript
 
-Before you use **JS** as the acronym, spell it out on the first use on the page.
+Before you use **JS** as the acronym, spell it out on the first use on the page: **JavaScript (JS)**.
 
 # K
 
@@ -212,7 +212,7 @@ Use **SnarkyJS**, instead of these (and similar) spellings:
 
 ## SNARK
 
-Use SNARK all upper case when you refer to the acronym that stands for zero-knowledge succinct non-interactive argument of knowledge.
+Use SNARK all upper case when you refer to the acronym that stands for zero-knowledge succinct non-interactive argument of knowledge. 
 
 ## SNARK workers
 
