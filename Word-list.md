@@ -70,7 +70,7 @@ Use:
 
 ## JavaScript
 
-If you use **JS** as the acronym, spell it out on first use.
+Before you use **JS** as the acronym, spell it out on the first use on the page.
 
 # K
 
@@ -126,7 +126,7 @@ Use **MINA** for the token.
 
 ## Mina CLI
 
-The Mina CLI is an ordinary application that runs the entire Mina blockchain, including (but not limited to) verifying zkApp execution proofs. The Mina CLI does not execute zkApps.
+The Mina CLI is the primary way for users to interact with the Mina network. The Mina CLI is an ordinary application that runs the entire Mina blockchain, including (but not limited to) verifying zkApp execution proofs. The Mina CLI does not execute zkApps.
 
 ## Mina zkApp CLI
 
@@ -137,7 +137,17 @@ Use **Mina zkApp CLI** or **zkApp CLI**, not:
 
 # N
 
+## npm
+
+## Node.js
+
 # O
+
+## OCaml
+
+## Ouroboros Samasika
+
+The Mina Protocol proof-of-stake (PoS) consensus mechanism.
 
 # P
 
@@ -145,14 +155,21 @@ Use **Mina zkApp CLI** or **zkApp CLI**, not:
 
 Use **page** to refer to individual pages of the documentation, such as [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs).
 
-## proof of stake
+## proof of stake (PoS)
 
-Use **proof of stake**, not:
+Before you use PoS as the acronym, spell it out on the first use on the page: **proof of stake (PoS)**. 
 
-- proof-of-stake
-- Proof of Stake
+## proof-of-stake consensus mechanism, proof-of-stake network
 
-Use hyphens only when the term modifies the following word. For example, **proof-of-stake consensus**.
+Hyphenate **proof-of-stake** only when the term modifies the following word. For example, **proof-of-stake consensus mechanism**.
+
+## proof of work (PoW)
+
+Before you use PoW as the acronym, spell it out on the first use on the page: **proof of work (PoW)**. 
+
+## proof-of-work consensus mechanism, proof-of-work network
+
+Hyphenate **proof-of-work** only when the term modifies the following word. For example, **proof-of-work consensus mechanism**.
 
 ## prover
 
@@ -212,7 +229,7 @@ Use **Testnet**, instead of these (and similar) spellings:
 
 ## TypeScript
 
-If you use **TS** as the acronym, spell it out on first use.
+Before you use **TS** as the acronym, spell it out on the first use on the page.
 
 # V
 
@@ -229,6 +246,8 @@ Use **verifier function** to describe the function that executes the custom logi
 ## Web3
 
 # Z
+
+## Zenhub
 
 ## zero knowledge
 
