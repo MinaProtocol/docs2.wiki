@@ -36,6 +36,10 @@ Use **Berkeley Testnet**.
 
 # C
 
+## coinbase reward
+
+The transaction fees block that producers earn for their work on the chain.
+
 # D
 
 ## Devnet
@@ -140,6 +144,8 @@ The Mina Protocol proof-of-stake (PoS) consensus mechanism.
 
 Use **page** to refer to individual pages of the documentation, such as [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs).
 
+## payout rewards
+
 ## proof of stake (PoS)
 
 Before you use PoS as the acronym, spell it out on the first use on the page: **proof of stake (PoS)**. 
@@ -177,6 +183,10 @@ Use **public key**. Do not use secret key.
 ## public/private key pair
 
 # R
+
+## reward payout
+
+Use **reward payout** to refer to the 95% of the rewards the block producer returns after they receive a delegation.
 
 # S
 
