@@ -22,7 +22,7 @@ Do not use **above** when referring to versions of the product. Use [**later**](
 
 ## AccountUpdate
 
-Use `AccountUpdate` for the class in SnarkyJS that represents account update instructions for the Mina network. Use when referring to an instance of the ` class, for example, when talking about code in a tutorial.
+Use `AccountUpdate` for the class in SnarkyJS that represents account update instructions for the Mina network. Use when referring to an instance of a class, for example, when talking about code in a tutorial.
 
 ## account update, account updates
 
@@ -95,26 +95,11 @@ Instead of:
 
 ## Mainnet
 
-Use **Mainnet**, not:
-
-- Main Net
-- mainnet
-
 ## Makefile
 
 ## Merkle tree
 
-Use **Merkle tree**, instead of these (and similar) spellings:
-
-- merkle tree
-- Merkle Tree
-
 ## Merkle mountain range
-
-Use **Merkle mountain range**, instead of these (and similar) spellings:
-
-- merkle mountain range
-- Merkle Mountain Range
 
 ## Mina
 
@@ -205,11 +190,6 @@ Use **smart contract** to refer to the code that is written with SnarkyJS. To re
 
 ## SnarkyJS
 
-Use **SnarkyJS**, instead of these (and similar) spellings:
-
-- snarkyJS 
-- snarkyjs
-
 ## SNARK
 
 Use SNARK all upper case when you refer to the acronym that stands for zero-knowledge succinct non-interactive argument of knowledge. 
@@ -221,11 +201,6 @@ Use to refer to the node that produces the proof.
 # T
 
 ## Testnet
-
-Use **Testnet**, instead of these (and similar) spellings:
-
-- TestNet
-- testnet
 
 ## TypeScript
 
@@ -255,8 +230,6 @@ Zero knowledge (zk) is a common noun and is capitalized only at the beginning of
 
 ## zero-knowledge proof
 
-Use **zero-knowledge proof**, do not use zero knowledge proof.
-
 ## zero-knowledge protocol
 
 ## zk
@@ -269,16 +242,6 @@ Use **zkApp** (singular) and **zkApps** (plural) refer to the UI + the smart con
 
 ## zkApp CLI
 
-Use **zkApp CLI**, instead of these (and similar) spellings:
-
-- zkApp Cli
-- Zkapp CLI
-
 ## zk-SNARK
 
 Use **zk-SNARK** (singular) and **zk-SNARKs** (plural).
-
-Incorrect usage:
-
-- zk-snarks
-- zksnarks
