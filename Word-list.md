@@ -235,9 +235,9 @@ Use **verifier function** to describe the function that executes the custom logi
 
 Zero knowledge (zk) is a common noun and is capitalized only at the beginning of a sentence. In other instances, all letters are lowercase. Unless it conflicts with Mina branding, hyphenate zero-knowledge only when used as a modifier. 
 
-## zero-knowledge proof
+## zero knowledge proof
 
-## zero-knowledge protocol
+## zero knowledge protocol
 
 ## zk
 
