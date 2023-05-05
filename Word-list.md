@@ -225,6 +225,8 @@ Use **verifier function** to describe the function that executes the custom logi
 
 # W
 
+## Wasm
+
 ## Web3
 
 # Z
