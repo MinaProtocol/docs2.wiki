@@ -42,6 +42,10 @@ The transaction fees block that producers earn for their work on the chain.
 
 # D
 
+## Dapp
+
+Use **Dapp** for decentralized apps. 
+
 ## Devnet
 
 A network dedicated to developers building on top of the Mina protocol.
