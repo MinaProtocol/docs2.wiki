@@ -36,6 +36,7 @@ This list covers important points. For more information about topics on the page
 - [Use active voice](https://developers.google.com/style/voice): make clear who's performing the action.
 - [Use standard American spelling](https://developers.google.com/style/spelling) and punctuation.
 - [Use serial commas](https://developers.google.com/style/commas-serial).
+- In general, in cases where American spelling differs from Commonwealth/"British" spelling, use the American [spelling](https://developers.google.com/style/spelling).
 
 ### Syntax Conventions
 
