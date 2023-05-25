@@ -36,6 +36,16 @@ To add docs, change the structure, or move docs in the navigation sidebar on the
 
 In some situations, it makes sense to provide a full title on the page `SnarkyJS Overview` but retain a brief title in the sidebar. 
 
+Frontmatter (preferred method of promoting content other than `title` to top of page)
+`title: SnarkyJS FAQ`
+`sidebar_label: FAQ`
+
+Existing workaround May 2023 and earlier:
+Before Berkely hard fork, the goal was to show the Info (zkApp programmability not on on Mina Mainnet, only deployed to Berkeley Testnet) as the first thing that's shown on the page:
+use `hide_title: true` and rely on the `# Heading1` for the title
+
+Without `hide_title: true`, the title is shown first with the Info box below it. 
+
 In this case, the Markdown frontmatter defines the title for the sidebar and hides it on the page:
 
 ```
