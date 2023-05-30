@@ -101,6 +101,8 @@ Instead of:
 
 # M
 
+## macOS
+
 ## Mainnet
 
 ## Makefile
