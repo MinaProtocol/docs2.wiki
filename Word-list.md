@@ -260,3 +260,7 @@ Use **zkApp** (singular) and **zkApps** (plural) refer to the UI + the smart con
 ## zk-SNARK
 
 Use **zk-SNARK** (singular) and **zk-SNARKs** (plural).
+
+## ZkProgram
+
+ZkPrograms are similar to zkApp smart contracts but are not tied to an on-chain account.
