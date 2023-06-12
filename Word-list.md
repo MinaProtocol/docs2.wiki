@@ -1,4 +1,4 @@
-This word list is our content guidelines that govern the terminology, voice and tone, and [style guidelines](docs-style-guide). 
+This word list is part of our content guidance that governs the terminology, voice and tone, and [style guidelines](docs-style-guide). 
 
 To help ensure consistency in the technical documentation, follow these recommendations for word choices and preferred use of common terms. 
 
@@ -38,7 +38,7 @@ Use **Berkeley Testnet**.
 
 ## coinbase reward
 
-The transaction fees block that producers earn for their work on the chain.
+The transaction fees that block producers earn for their work on the chain.
 
 # D
 
@@ -190,6 +190,10 @@ Use **public key**. Do not use secret key.
 ## reward payout
 
 Use **reward payout** to refer to the 95% of the rewards the block producer returns after they receive a delegation.
+
+## RFC
+
+At O(1) Labs, request for comments (RFCs) manage planned changes and provide a contextual historical artifact. https://github.com/o1-labs/rfcs 
 
 # S
 
