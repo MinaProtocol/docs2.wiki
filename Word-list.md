@@ -84,6 +84,10 @@ Before you use **JS** as the acronym, spell it out on the first use on the page:
 
 ## key pair
 
+## Kimchi
+
+The proof system for Mina, Kimchi is the main machinery that generates the recursive proofs that keep the Mina blockchain small (about 22 KB). Kimchi is a zero-knowledge proof system that’s a variant of PLONK.
+
 # L
 
 ## later
@@ -148,6 +152,14 @@ The Mina Protocol proof-of-stake (PoS) consensus mechanism.
 Use **page** to refer to individual pages of the documentation, such as [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs).
 
 ## payout rewards
+
+## PLONK
+
+Permutations over Lagrange-bases for Oecumenical Noninteractive arguments of Knowledge (PLONK) is general-purpose zero-knowledge proof scheme.
+
+## Pickles
+
+Mina’s inductive zk-SNARK composition system. See [Pickles](https://o1-labs.github.io/proof-systems/specs/pickles.html) in Mina book.
 
 ## proof of stake (PoS)
 
