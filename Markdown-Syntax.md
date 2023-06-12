@@ -71,3 +71,14 @@ The first heading 1 in the content defines the sidebar text:
 - To include the expected output of a command, add an introduction to the results, and then add the expected output in another code fence:
 
   <img width="300" alt="image" src="https://user-images.githubusercontent.com/10067215/234673074-51406db0-1a61-4816-9de3-ba476799afd8.png">
+
+## Links to videos
+
+To embed video in docs, you can look at working models like [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs)](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs).
+
+Syntax:
+
+```markdown
+[![What are Zero Knowledge Proofs? | Mina Protocol](https://res.cloudinary.com/marcomontalbano/image/upload/v1660337712/video_to_markdown/images/youtube--GvwYJDzzI-g-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=GvwYJDzzI-g "What are Zero Knowledge Proofs? | Mina Protocol")
+
+```
