@@ -36,6 +36,10 @@ Use **Berkeley Testnet**.
 
 # C
 
+## CEX, CEXes
+
+A centralized exchange (CEX) is a business that specializes in helping make transactions happen between two parties.
+
 ## coinbase reward
 
 The transaction fees that block producers earn for their work on the chain.
@@ -61,6 +65,10 @@ Use:
 - In Mina zkApp CLI version 0.7.5 and earlier
 
 # F
+
+## fee payer
+
+Fee payer account (no hyphen).
 
 ## field
 
