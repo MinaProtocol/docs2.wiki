@@ -48,7 +48,11 @@ The transaction fees that block producers earn for their work on the chain.
 
 ## Dapp
 
-Use **Dapp** for decentralized apps. 
+Use **Dapp** for decentralized apps.
+
+## DeFi
+
+Before you use **DeFi** as the acronym, spell it out on the first use on the page: **decentralized finance (DeFi)**.
 
 ## Devnet
 
