@@ -78,4 +78,4 @@ Adding the embedded element directly in the docs improves UX and SEO.
 
 To embed video in docs, look at working models like https://github.com/o1-labs/docs2/blob/main/docs/about-mina/what-are-zero-knowledge-proofs.mdx for the [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs) page.
 
-For steps to directly add the iframe HTML, see https://github.com/o1-labs/docs2/pull/423. 
+For steps to directly add the iframe HTML, see https://github.com/o1-labs/docs2/pull/423 and https://github.com/o1-labs/docs2/pull/427/. 
