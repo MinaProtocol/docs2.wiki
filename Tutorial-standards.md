@@ -2,6 +2,10 @@ Tutorials are learning-oriented docs that provide a hands-on walk-through of us
 
 Tutorials are a series of guided steps for a zkApp developer to complete a specific project so that a beginner can achieve a goal using the product. 
 
+## Dependencies
+
+Each tutorial is tested for a specific version. Be sure to link to tutorials landing page for the requisites.
+
 ## Audience
 
 Write for the zkApp developer audience using the second person pronoun "you":
