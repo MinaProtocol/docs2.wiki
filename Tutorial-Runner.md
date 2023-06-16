@@ -11,7 +11,7 @@ For example:
 
 <img width="310" alt="image" src="https://user-images.githubusercontent.com/10067215/234676275-9ced14c6-735d-4010-b763-9da54df7756b.png">
 
-To prevent the verification when you want to show generic TypeScript code blocks as examples of using an API, use an ignore flag:
+To prevent the verification when you want to show generic TypeScript code blocks, like examples of using an API, use an ignore flag:
 
 <img width="610" alt="image" src="https://user-images.githubusercontent.com/10067215/234690722-57a3a3d8-85ea-48ff-b93c-5d424558e01b.png">
 
@@ -28,7 +28,7 @@ For example:
 
 <hr />
 
-If you wish to troubleshoot, you can run the tutorial runner locally by installing [act](https://github.com/nektos/act#installation) and running the following command:
+To troubleshoot, you can run the tutorial runner locally by installing [act](https://github.com/nektos/act#installation) and running the following command:
 
 ```sh
 act --job=<tutorial>
