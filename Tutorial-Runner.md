@@ -6,6 +6,7 @@ Thanks to a community member [contribution](https://github.com/o1-labs/docs2/pul
 - Code fences require a valid file path to the example `.ts` file
 - Code snippets must be valid TypeScript code
 - Line numbers and command prompts (`$`) are stripped by the copy-to-clipboard action present on the published doc
+- The zkApp CLI installation command in the tutorial doc needs to execute to get things started.
 
 For example:
 
