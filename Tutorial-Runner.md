@@ -35,3 +35,10 @@ To troubleshoot, you can run the tutorial runner locally by installing [act](htt
 act --job=<tutorial>
 # Run tutorial 1: act --job=hello-world
 ```
+
+<hr />
+
+The tutorial runner checks only the first tutorial, see the CI config: https://github.com/o1-labs/docs2/blob/aeeafe9f0fc5cea76cc82ff34a024eee6d1c21e2/.github/workflows/test-tutorials.yml#L19
+
+The runner script provides some documentation at the top:
+https://github.com/o1-labs/docs2/blob/5ef5ad27673af2de555c5c938bd0d8f93bdd73b8/scripts/tutorial-runner.ts
