@@ -24,6 +24,7 @@ Update the [docusaurus.config.js](https://github.com/o1-labs/docs2/blob/main/doc
             from: '/snapps',
             to: '/zkapps',
           },
+        ...
 ```
 
 ## Global redirects 
