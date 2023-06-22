@@ -6,7 +6,8 @@ Update the [docusaurus.config.js](https://github.com/o1-labs/docs2/blob/main/doc
 
 - [Permalink with examples](https://github.com/o1-labs/docs2/blob/736d30e171bcaabe217a4121c1593b1d42d88f1d/docusaurus.config.js#L30C9-L30C9)
 
-`        redirects: [
+```
+       redirects: [
           {
             from: '/about-mina/overview',
             to: '/about-mina',
@@ -22,7 +23,8 @@ Update the [docusaurus.config.js](https://github.com/o1-labs/docs2/blob/main/doc
           {
             from: '/snapps',
             to: '/zkapps',
-          },`
+          },
+```
 
 ## Global redirects 
 
