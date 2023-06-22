@@ -1,4 +1,4 @@
-Redirects happen two ways:
+Redirects happen in two ways:
 
 ## File-based redirects
 
