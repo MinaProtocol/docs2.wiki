@@ -271,6 +271,8 @@ Use **verifier function** to describe the function that executes the custom logi
 
 ## Web3
 
+## web worker
+
 # Z
 
 ## Zenhub
