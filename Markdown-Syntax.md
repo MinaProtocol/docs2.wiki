@@ -72,6 +72,26 @@ The first heading 1 in the content defines the sidebar text:
 
   <img width="300" alt="image" src="https://user-images.githubusercontent.com/10067215/234673074-51406db0-1a61-4816-9de3-ba476799afd8.png">
 
+## Adding images to docs
+
+Add the image file to the `/docs2/static/img` directory.
+
+Use this syntax for the image and caption:
+
+```markdown
+<figure>
+  <img
+    src="/img/2_zkApps_Examples.jpg"
+    alt="Example zkApp zero knowledge applications."
+    width="85%"
+  />
+  <figcaption>
+    zkApps are a great fit for applications that require proof that you have a
+    secret without revealing it to anyone.
+  </figcaption>
+</figure>
+```
+
 ## Adding videos in docs
 
 The ResponsiveVideo component improves UX and SEO, provides an optimal viewing experience across different devices, and ensures our embedded YouTube videos scale properly and maintain a mobile-friendly interface. 
