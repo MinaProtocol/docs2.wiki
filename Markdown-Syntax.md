@@ -139,7 +139,6 @@ Participate in the [#zkapps-developers](https://discord.com/channels/48443722105
 
 ### Popular channels
 
-```markdown
 [#announcements](https://discord.com/channels/484437221055922177/601171209287368715) 
 [#delegation-program](https://discord.com/channels/484437221055922177/808895957978447882)
 [#grants](https://discord.com/channels/484437221055922177/727960609832042607) 
@@ -149,5 +148,4 @@ Participate in the [#zkapps-developers](https://discord.com/channels/48443722105
 [#security](https://discord.com/channels/484437221055922177/799979001585336331) 
 [#zkapps-developers](https://discord.com/channels/484437221055922177/915745847692636181) 
 [#zkapps-general](https://discord.com/channels/484437221055922177/910549624413102100) 
-```
 
