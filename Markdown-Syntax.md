@@ -74,7 +74,7 @@ The first heading 1 in the content defines the sidebar text:
 
 ## Adding images to docs
 
-Add the image file to the `/docs2/static/img` directory.
+Add the .png or .jpg image file to the `/docs2/static/img` directory.
 
 Use this syntax for the image and caption:
 
