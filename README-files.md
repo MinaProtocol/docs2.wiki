@@ -1,5 +1,7 @@
 README files are the welcome sign for the project and form the first impression of the project for new users and potential contributors.
 
+The README content keeps essential information close to the code and signals that a community is active. A quality README elevates the quality of any project and shares information that makes the project more attractive to contributors. 
+
 ## README content
 
 1. Title
@@ -8,6 +10,7 @@ README files are the welcome sign for the project and form the first impression 
 4. Usage instructions
 4. How users can get help
 5. Links to essential documentation
+   - Use absolute links so that the links work on npm 
 6. Link to your project's license
 
 ## Nice to haves
