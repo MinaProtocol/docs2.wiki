@@ -1,8 +1,8 @@
 README files are the welcome sign for the project and form the first impression of the project for new users and potential contributors.
 
-The README content keeps essential information close to the code and signals that a community is active. A quality README elevates the quality of any project and shares information that makes the project more attractive to contributors. 
+The README content keeps important information close to the code and signals that a community is active. A quality README elevates the quality of any project and shares information that makes the project more attractive to contributors. 
 
-## README content
+## Essential content
 
 1. Title
 2. A few short statements describing why your project exists and what it does
