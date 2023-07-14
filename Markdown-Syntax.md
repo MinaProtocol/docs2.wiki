@@ -106,7 +106,7 @@ Easiest is to look at working models like https://github.com/o1-labs/docs2/blob/
 
 3. Click the **Copy** button to copy the link to the video.
 
-4. Add this import statement at the top of the .mdx file:
+4. Add this import statement at the top of the .mdx file outside of the metadata blocks. Right after the last `---` is fine:
 
 ```
 import ResponsiveVideo from '@site/src/components/common/ResponsiveVideo';
