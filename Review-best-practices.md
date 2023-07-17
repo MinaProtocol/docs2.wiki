@@ -4,7 +4,7 @@ All user-impacting updates on the codebase require corresponding updates to the 
 
 Developers who know the feature best write the first draft of content for changes and new features (in PRs, in GitHub issues, in [RFCs](https://github.com/o1-labs/rfcs). Feature documentation is part of our development “definition of done.”
 
-See the [docs contributing](https://github.com/o1-labs/docs2/blob/main/CONTRIBUTING.md)](https://github.com/o1-labs/docs2/blob/main/CONTRIBUTING.md) guidelines.
+See the [docs contributing](https://github.com/o1-labs/docs2/blob/main/CONTRIBUTING.md) guidelines.
 
 Follow best practices for docs PR reviews, some of the best feedback comes line-by-line.
 
