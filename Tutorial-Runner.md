@@ -8,6 +8,12 @@ Thanks to a community member [contribution](https://github.com/o1-labs/docs2/pul
 - Line numbers and command prompts (`$`) are stripped by the copy-to-clipboard action present on the published doc
 - The zkApp CLI installation command in Tutorial 1 needs to execute to get things started.
 
+The tutorial runner requires the zkApp CLI install command:
+
+```sh
+$ npm install -g zkapp-cli
+```
+
 For example:
 
 <img width="310" alt="image" src="https://user-images.githubusercontent.com/10067215/234676275-9ced14c6-735d-4010-b763-9da54df7756b.png">
