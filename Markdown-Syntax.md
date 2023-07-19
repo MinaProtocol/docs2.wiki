@@ -1,5 +1,31 @@
 The docs are written in Markdown `.mdx` files. 
 
+## Links
+
+Use short [descriptive link text](https://developers.google.com/style/link-text) that helps provide context for the material that you're linking to. For example, links to external URLs:
+
+```markdown
+The Mina zkApp CLI makes it easy to follow recommended best practices by providing project scaffolding, including dependencies such as SnarkyJS, a test framework [Jest](https://jestjs.io/), code auto-formatting [Prettier](https://prettier.io/
+), linting [ES Lint](https://eslint.org/), and more.
+```
+
+Syntax for linking to other doc pages:
+
+```markdown
+See [how zkApps work](/zkapps/how-zkapps-work), [how to write a zkApp](/zkapps/how-to-write-a-zkapp), and [zkApps for Ethereum Developers](/zkapps/zkapps-for-ethereum-developers)
+```
+
+Syntax for linking to headings within a doc page:
+
+```
+See [Install Mina zkApp CLI](/zkapps/how-to-write-a-zkapp#install-mina-zkapp-cli)
+```
+
+Markdown links work in different ways on our docs site. Although you can use a relative path, the preferred syntax is to use the file path after the base docs site URL. 
+
+Select the heading in the docs page to get the direct link. Omit `https://docs.minaprotocol.com/` (or preview docs host) from the URL:
+![image](https://github.com/o1-labs/docs2/assets/10067215/9bf7ff4e-37cd-4a00-ac2c-62259e805c29)
+
 ## Callouts
 
 Use this [Callout syntax](https://docusaurus.io/docs/markdown-features/admonitions). 
