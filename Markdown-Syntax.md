@@ -4,14 +4,14 @@ The docs are written in Markdown `.mdx` files.
 
 Use short [descriptive link text](https://developers.google.com/style/link-text) that helps provide context for the material that you're linking to. For example, links to external URLs:
 
-```markdown
+```
 The Mina zkApp CLI makes it easy to follow recommended best practices by providing project scaffolding, including dependencies such as SnarkyJS, a test framework [Jest](https://jestjs.io/), code auto-formatting [Prettier](https://prettier.io/
 ), linting [ES Lint](https://eslint.org/), and more.
 ```
 
 Syntax for linking to other doc pages:
 
-```markdown
+```
 See [how zkApps work](/zkapps/how-zkapps-work), [how to write a zkApp](/zkapps/how-to-write-a-zkapp), and [zkApps for Ethereum Developers](/zkapps/zkapps-for-ethereum-developers)
 ```
 
