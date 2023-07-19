@@ -123,13 +123,13 @@ Developers can experience up to a 50% productivity boost when documentation is u
 
 The ResponsiveVideo component improves UX and SEO, provides an optimal viewing experience across different devices, and ensures our embedded YouTube videos scale properly and maintain a mobile-friendly interface. 
 
-Easiest is to look at working models like https://github.com/o1-labs/docs2/blob/main/docs/about-mina/what-are-zero-knowledge-proofs.mdx for the [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs) page.
+Easiest is to look at the Markdown syntax for working models, like [https://github.com/o1-labs/docs2/blob/main/docs/about-mina/what-are-zero-knowledge-proofs.mdx](https://github.com/o1-labs/docs2/blob/main/docs/about-mina/what-are-zero-knowledge-proofs.mdx) that embeds a video in  the [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs) page.
 
 1. On a computer, go to the YouTube video you want to embed.
 
-2. Click **Share**. 
+2. Click **Share** > **Embed**. 
 
-3. Click the **Copy** button to copy the link to the video.
+3. In the embed video frame, copy the `src="https://www.youtube.com/embed/xxx"` code.
 
 4. Add this import statement at the top of the .mdx file outside of the metadata blocks. Right after the last `---` is fine:
 
@@ -137,10 +137,10 @@ Easiest is to look at working models like https://github.com/o1-labs/docs2/blob/
 import ResponsiveVideo from '@site/src/components/common/ResponsiveVideo';
 ```
 
-5. Add the responsive iFrame where you want your video in the doc page:
+5. Add the video where you want it to appear on the doc page:
 
 ```
-<ResponsiveVideo src="your_embed_link_here" />
+<ResponsiveVideo src="https://www.youtube.com/embed/xxx" />
 ```
 
 PR for the ResponsiveVideo component https://github.com/o1-labs/docs2/pull/427/. 
