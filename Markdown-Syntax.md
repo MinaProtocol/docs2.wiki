@@ -23,8 +23,7 @@ See [Install Mina zkApp CLI](/zkapps/how-to-write-a-zkapp#install-mina-zkapp-cli
 
 Markdown links work in different ways on our docs site. Although you can use a relative path, the preferred syntax is to use the file path after the base docs site URL. 
 
-Select the heading in the docs page to get the direct link. Omit `https://docs.minaprotocol.com/` (or preview docs host) from the URL:
-![image](https://github.com/o1-labs/docs2/assets/10067215/9bf7ff4e-37cd-4a00-ac2c-62259e805c29)
+Select the heading on the docs page to display the direct link in the web browser address bar. Copy the link after  `https://docs.minaprotocol.com/`. 
 
 ## Callouts
 
