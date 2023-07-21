@@ -3,7 +3,7 @@ This word list is part of our content guidance that governs the terminology, voi
 To help ensure consistency in the technical documentation, follow these recommendations for word choices and preferred use of common terms. 
 
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) 
-[H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n)
+[H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o)
 [P](#p) [R](#r) [S](#s) [T](#t) [V](#v) [W](#w) [Z](#z)
 
 ## &
@@ -155,6 +155,10 @@ Use **Mina zkApp CLI** when writing about the CLI you use to create a zkApp for 
 
 ## OCaml
 
+## off-chain
+
+## on-chain
+
 ## Ouroboros Samasika
 
 The Mina Protocol proof-of-stake (PoS) consensus mechanism.
@@ -289,11 +293,11 @@ Zero knowledge (zk) is a common noun and is capitalized only at the beginning of
 
 ## zk
 
-Use lowercase **zk** acronym for zero knowledge.
+Use the lowercase **zk** acronym for zero knowledge.
 
 ## zkApp
 
-Use **zkApp** (singular) and **zkApps** (plural) refer to the UI + the smart contract. Letter casing may vary based on the context. If you are not sure, please ask. zkApps executed externally from the Mina blockchain in Node.js or in a user's browser, depending on their architecture.
+Use **zkApp** (singular) and **zkApps** (plural) to refer to the UI + the smart contract. Letter casing may vary based on the context. If you are not sure, please ask. zkApps executed externally from the Mina blockchain in Node.js or in a user's browser, depending on their architecture.
 
 ## zkApp CLI
 
