@@ -1,9 +1,8 @@
-README files are the welcome sign for the project and form the first impression of the project for new users and potential contributors. The README is the front page of the project — it's often the first impression you make on your users and contributors. An effective README file needs to tell your audience what your project does, how to use it, and how they can help out.
+README files are the welcome sign for the project and form the first impression of the project for new users and potential contributors. An effective README file tells your audience what your project does, how to use it, and how they can help out.
 
 The README content keeps important information close to the code and signals that a community is active. A quality README elevates the quality of any project and shares information that makes the project more attractive to contributors. 
 
-
-The README is the central hub for all the information that users need to understand a project. links to detailed information for contributors.
+As the central hub for all the information that users need to understand a project, ensure your README includes all of the essential content.
 
 ## Essential content
 
