@@ -33,3 +33,5 @@ The README is the central hub for all the information that users need to underst
 - Badges
 - Tests
 - Code examples and how to run them
+
+Need inspiration? See [How to Write a Great README](https://www.appsmith.com/blog/write-a-great-readme).
