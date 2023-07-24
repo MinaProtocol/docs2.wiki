@@ -129,7 +129,7 @@ Easiest is to look at the Markdown syntax for working models, like [https://gith
 
 2. Click **Share** > **Embed**. 
 
-3. In the embed video frame, copy the `src="https://www.youtube.com/embed/xxx"` code.
+3. In the embed video frame, copy the `src="https://www.youtube.com/embed/xxx"` code fragment.
 
 4. Add this import statement at the top of the .mdx file outside of the metadata blocks. Right after the last `---` is fine:
 
@@ -163,8 +163,6 @@ In the Discord app and [[Discord.com/app](http://discord.com/app)](http://discor
 
 - Right-click a channel and select **Copy Link**.
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bac7e804-ad86-44e6-94e0-41059d9f30cb/Untitled.png)
-    
 The resulting shares of channel references are more uniform to share in the docs, Tweets, and other content. 
 
 Using these channel URLs has several nifty benefits:
@@ -176,7 +174,7 @@ Using these channel URLs has several nifty benefits:
     For example, here's a direct link to the #zkapps-developers channel:
     https://discord.com/channels/484437221055922177/915745847692636181
     
-Add the link only to the channel name as shown in the following example:
+Add the link only to the channel name text as shown in the following example:
 
 ### Example for #zkapps-developers
 
