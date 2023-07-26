@@ -30,6 +30,10 @@ Use **account update** and **account update** as the technical term for a part o
 
 # B
 
+## Boolean, boolean
+
+Use **Boolean** to refer to Boolean logic or Boolean algebra. Use **boolean** to refer to a data type.
+
 ## Berkeley Testnet
 
 Use **Berkeley Testnet**. 
