@@ -117,6 +117,16 @@ Use this syntax for the image and caption:
 </figure>
 ```
 
+## Adding files to docs
+
+The [Mina Delegation Program Return Addresses](https://docs.google.com/spreadsheets/d/1Fm4XSS9Xu4eWAhpM06sdySUKvLClR5SculXfP5o5sSc/edit#gid=0) spreadsheet is the canonical source of the `Mina_Foundation_Addresses.csv` file that users are prompted to download in the [Mina Foundation Delegation Program](https://docs.minaprotocol.com/node-operators/foundation-delegation-program). 
+
+Add the file to the `static` directory and then use this syntax to link to the file:
+
+```markdown
+[Mina Foundation addresses](/Mina_Foundation_Addresses.csv)
+```
+
 ## Adding videos in docs
 
 Developers can experience up to a 50% productivity boost when documentation is up-to-date, detailed, reliable, and comes in different formats (docs + blogs, videos, forums. Source: [State of the Octoverse 2021](https://octoverse.github.com/2021/). Consider adding videos!
