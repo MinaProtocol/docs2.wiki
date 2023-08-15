@@ -161,9 +161,13 @@ Best practices for sharing links to Mina Protocol Discord.
 
 ### Invite links to Mina Protocol Discord
 
-The official invite link for the Mina Protocol Discord is under review. Tracking is on `https://bit.ly/MinaDiscord` so we might want to change:
+The official invite link for the Mina Protocol Discord is under review (MF Sherry and Andrea). Tracking is on `https://bit.ly/MinaDiscord` so we want to change docs links from:
 
-[`https://discord.gg/minaprotocol`](https://discord.gg/minaprotocol)
+- [Mina Protocol Discord](https://discord.gg/minaprotocol)
+
+To:
+
+- [Mina Protocol Discord](https://bit.ly/MinaDiscord)
 
 This URL resolves to `https://discord.com/invite/minaprotocol`.
 
