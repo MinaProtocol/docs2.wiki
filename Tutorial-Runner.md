@@ -7,6 +7,8 @@ Thanks to a community member [contribution](https://github.com/o1-labs/docs2/pul
 - Code snippets must be valid TypeScript code
 - Line numbers and command prompts (`$`) are stripped by the copy-to-clipboard action present on the published doc
 - The zkApp CLI installation command in Tutorial 1 needs to execute to get things started.
+- The tutorial runner goes through the tutorial file (.mdx) and collects all code snippets, writes them into the specified file and executed scripts to run them
+- You can use comments to "hide" code from being rendered, while still allowing the tutorial runner to pick it up
 
 The tutorial runner requires the zkApp CLI install command:
 
