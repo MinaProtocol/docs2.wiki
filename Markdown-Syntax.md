@@ -59,7 +59,7 @@ The built-in Docusaurus support renders the JSX in Markdown `.mdx` files as Reac
 
 To add docs, change the structure, or move docs in the navigation sidebar on the published docs website, update [sidebars.js](https://github.com/o1-labs/docs2/blob/main/sidebars.js).
 
-All markdown files in the /docs repo are published. The entry in `sidebars.js` just controls how the page appears in the sidebar. To include a page in the docs, like [Experimental](https://docs.minaprotocol.com/zkapps/experimental), just omit it from `sidebars.js`.
+All markdown files in the /docs directory are published. The entry in `sidebars.js` just controls how the page appears in the sidebar. To include a page in the docs, like [Experimental](https://docs.minaprotocol.com/zkapps/experimental), just omit it from `sidebars.js`.
 
 In some situations, it makes sense to provide a full title on the page `SnarkyJS Overview` but retain a brief title in the sidebar. 
 
