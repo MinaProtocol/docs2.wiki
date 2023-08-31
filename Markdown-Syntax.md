@@ -118,6 +118,11 @@ Use this syntax for the image and caption:
   </figcaption>
 </figure>
 ```
+### Docs home page
+
+The source image for the docs home page is in `static/img/homepage/zkapp_developers.png`.
+
+The content on the docs home page https://github.com/o1-labs/docs2/blob/main/docs/welcome.mdx is rendered from a React component.
 
 ## Adding files to docs
 
