@@ -1,6 +1,6 @@
 The zkApp Tutorials at [zkApp Tutorials](https://docs.minaprotocol.com/zkapps/tutorials/hello-world) use a tutorial runner to verify TypeScript code. See [tutorial-runner.ts](https://github.com/o1-labs/docs2/blob/main/scripts/tutorial-runner.ts) in GitHub.
 
-Thanks to a community member [contribution](https://github.com/o1-labs/docs2/pull/209), the tutorial checker verifies the TypeScript code in code blocks:
+The tutorial checker verifies the TypeScript code in code blocks:
 
 - Code fences for TypeScript require `ts` syntax and a valid filename `` `ts src/main.ts` ``
 - Code fences require a valid file path to the example `.ts` file
@@ -46,7 +46,7 @@ act --job=<tutorial>
 
 <hr />
 
-The tutorial runner checks only the first tutorial, see the CI config: https://github.com/o1-labs/docs2/blob/aeeafe9f0fc5cea76cc82ff34a024eee6d1c21e2/.github/workflows/test-tutorials.yml#L19
+Until all of the current work is completed, the tutorial runner checks only the first tutorial, see the CI config: https://github.com/o1-labs/docs2/blob/aeeafe9f0fc5cea76cc82ff34a024eee6d1c21e2/.github/workflows/test-tutorials.yml#L19
 
 The runner script provides some documentation at the top:
 https://github.com/o1-labs/docs2/blob/5ef5ad27673af2de555c5c938bd0d8f93bdd73b8/scripts/tutorial-runner.ts
