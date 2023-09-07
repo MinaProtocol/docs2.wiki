@@ -27,7 +27,7 @@ Select the heading on the docs page to display the direct link in the web browse
 
 ## Callouts
 
-For general information on notice types, see [Notices](https://developers.google.com/style/notices).
+For general information and guidance on notice types, see [Notices](https://developers.google.com/style/notices).
 
 When you decide to use a callout, use one of the following notice types and this [Callout syntax](https://docusaurus.io/docs/markdown-features/admonitions). 
   
@@ -55,7 +55,7 @@ While Mina and its SDKs do support the memo field when sending a transaction, th
 :::
 ```
 
-* **Experimental** Use for zkApp experimental features.
+* **Experimental** Use for zkApp experimental features and be sure to link to the [Experimental features](https://docs.minaprotocol.com/zkapps/experimental) page.
 
 ```markdown
 :::experimental
@@ -76,7 +76,7 @@ The use of the ZkProgram API with recursion is experimental. This API may change
 
 ```markdown
 :::danger
-Use `assertNothing()` with caution. Using `assertNothing()` could cause security issues through unexpected behavior if used improperly. Be certain you know what you're doing before using this.
+Use `assertNothing()` with caution. Using `assertNothing()` could cause security issues through unexpected behavior if used improperly. 
 :::
 ```
 
@@ -88,8 +88,8 @@ The built-in Docusaurus support renders the JSX in Markdown `.mdx` files as Reac
 
 To add docs, change the structure, or move docs in the navigation sidebar on the published docs website, update [sidebars.js](https://github.com/o1-labs/docs2/blob/main/sidebars.js).
 
-All markdown files in the /docs directory are published. The entry in `sidebars.js` just controls how the page appears in the sidebar. To include a page in the docs, like [Experimental](https://docs.minaprotocol.com/zkapps/experimental), just omit it from `sidebars.js`.
-oIn some situations, it makes sense to provide a full title on the page `o1js Overview` but retain a brief title in the sidebar. 
+All markdown files in the `/docs` directory are published. The entry in `sidebars.js` just controls how the page appears in the sidebar. To include a page in the docs, like [Experimental](https://docs.minaprotocol.com/zkapps/experimental), just omit it from `sidebars.js`.
+In some situations, it makes sense to provide a full title on the page `o1js Overview` but retain a brief title in the sidebar. 
 
 Frontmatter (preferred method of promoting content other than `title` to top of page)
 `title: o1js FAQ`
