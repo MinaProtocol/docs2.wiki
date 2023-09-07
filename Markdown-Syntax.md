@@ -4,20 +4,20 @@ The docs are written in Markdown `.mdx` files.
 
 Use short [descriptive link text](https://developers.google.com/style/link-text) that helps provide context for the material that you're linking to. For example, links to external URLs:
 
-```
+```markdown
 The Mina zkApp CLI makes it easy to follow recommended best practices by providing project scaffolding, including dependencies such as SnarkyJS, a test framework [Jest](https://jestjs.io/), code auto-formatting [Prettier](https://prettier.io/
 ), linting [ES Lint](https://eslint.org/), and more.
 ```
 
 Syntax for linking to other doc pages:
 
-```
+```markdown
 See [how zkApps work](/zkapps/how-zkapps-work), [how to write a zkApp](/zkapps/how-to-write-a-zkapp), and [zkApps for Ethereum Developers](/zkapps/zkapps-for-ethereum-developers)
 ```
 
 Syntax for linking to headings within a doc page:
 
-```
+```markdown
 See [Install Mina zkApp CLI](/zkapps/how-to-write-a-zkapp#install-mina-zkapp-cli)
 ```
 
@@ -27,29 +27,58 @@ Select the heading on the docs page to display the direct link in the web browse
 
 ## Callouts
 
-Use this [Callout syntax](https://docusaurus.io/docs/markdown-features/admonitions). 
+For general information on notice types, see [Notices](https://developers.google.com/style/notices).
 
-You can update the callout headline, but not the callout icon.
-
-* **Danger** Use for security warnings. For example, where failure to take an action can result in a security vulnerability (for example, loss of funds or XSS attack). For example, "Always validate user-provided data to prevent XSS attacks." 
-
-    ![danger](https://i.ibb.co/PMtTgXb/Screen-Shot-2021-10-04-at-6-22-43-PM.png)
+When you decide to use a callout, use one of the following notice types and this [Callout syntax](https://docusaurus.io/docs/markdown-features/admonitions). 
   
-* **Info** Use for limitations and "must know" information.
+* **Info** Use for "must know" information.
   
-    ![info](https://i.ibb.co/7zY6prk/Screen-Shot-2021-10-04-at-6-22-58-PM.png)
+```markdown
+:::info
+The SNARK-based system and sidecar are two different uptime tracking systems. The SNARK-based system will be replacing the sidecar system. Until further notice during this transition, it is required to run BOTH the SNARK-based system and sidecar on the same node for the current cycle.
+:::
+```
 
 * **Note** Use for general and "nice to know" information.
   
-    ![note](https://i.ibb.co/HHBDvZJ/Screen-Shot-2021-10-18-at-11-15-15-AM.png)
+```markdown
+:::note
+Newly staked accounts incur a delay of 18 to 29 days before you start receiving rewards.
+:::
+```
 
-* **Tip** Do not use, mostly because of the green color.
+* **Tip** Use for context-relevant, helpful information.
 
-    ![tip](https://i.ibb.co/XkfWCNc/Screen-Shot-2021-10-04-at-6-23-09-PM.png)
+```markdown
+:::tip
+While Mina and its SDKs do support the memo field when sending a transaction, the recommended best practice is <u>do NOT require a memo for deposits</u>.
+:::
+```
 
-* **Caution** Do not use.
+* **Experimental** Use for zkApp experimental features.
 
-    ![caution](https://i.ibb.co/2Fwv7jN/Screen-Shot-2021-10-04-at-6-22-50-PM.png)
+```markdown
+:::experimental
+The use of the ZkProgram API with recursion is experimental. This API may change. 
+:::
+```
+
+* **Caution** Use to provide critical information that a user can't reverse if they continue with the task, for example, to warn a user of data loss and there's a consequence they can't reverse.
+
+```markdown
+:::caution
+- Mina APIs are still under construction, so these endpoints may change.
+- By default, the GraphQL port is bound to localhost. Exposing the GraphQL API to the internet allows anyone to send Mina from the accounts known to the daemon.
+:::
+```
+
+* **Danger** Use for security warnings. For example, where failure to take an action can result in a security vulnerability (for example, loss of funds or XSS attack). For example, "Always validate user-provided data to prevent XSS attacks." 
+
+```markdown
+:::danger
+Use `assertNothing()` with caution. Using `assertNothing()` could cause security issues through unexpected behavior if used improperly. Be certain you know what you're doing before using this.
+:::
+```
 
 ## Markdown and JavaScript
 
