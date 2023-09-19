@@ -159,7 +159,7 @@ Use **Mina zkApp CLI** when writing about the CLI you use to create a zkApp for 
 
 ## o1js
 
-Always lowercase. Supersedes SnarkyJS.
+Always lowercase, even at the beginning of a sentence. **o1js** is always one word (no space). Supersedes [SnarkyJS](#snarkyjs), as of September 2023 [SnarkyJS is now o1js](https://blog.o1labs.org/snarkyjs-is-now-o1js-e220e56fe570).
 
 ## OCaml
 
