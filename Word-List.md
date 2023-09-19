@@ -157,6 +157,10 @@ Use **Mina zkApp CLI** when writing about the CLI you use to create a zkApp for 
 
 # O
 
+## o1js
+
+Always lowercase. Supersedes SnarkyJS.
+
 ## OCaml
 
 ## off-chain
@@ -240,6 +244,8 @@ Use **section** to refer to a top-level section of the documentation, such as th
 Use **smart contract** to refer to the code that is written with SnarkyJS. To refer to the UI + the smart contract, use [zkApp](#zkapp).
 
 ## SnarkyJS
+
+Do not use. Superseded by o1js product rename September 2023. [SnarkyJS is now o1js](https://blog.o1labs.org/snarkyjs-is-now-o1js-e220e56fe570).
 
 ## SNARK
 
