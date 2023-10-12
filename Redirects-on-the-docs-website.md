@@ -14,7 +14,7 @@ Tips:
 - Do not introduce circular redirects.
 - Build the docs locally to see the Vercel docs build errors. See [[Debugging build errors](https://github.com/o1-labs/docs2/blob/main/README.md#debugging-build-errors) in the docs README.
 
-- [Permalink with examples](https://github.com/o1-labs/docs2/blob/736d30e171bcaabe217a4121c1593b1d42d88f1d/docusaurus.config.js#L30C9-L30C9)
+[Permalink with redirect examples](https://github.com/o1-labs/docs2/blob/736d30e171bcaabe217a4121c1593b1d42d88f1d/docusaurus.config.js#L30C9-L30C9)
 
 ```
        redirects: [
