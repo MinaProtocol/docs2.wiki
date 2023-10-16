@@ -30,6 +30,10 @@ Use **account update** and **account update** as the technical term for a part o
 
 # B
 
+## Base58
+
+## Base68
+
 ## Boolean, boolean
 
 Use **Boolean** to refer to Boolean logic or Boolean algebra. Use **boolean** to refer to a data type.
@@ -152,6 +156,8 @@ The Mina CLI is installed when you [install Mina](https://docs.minaprotocol.com/
 Use **zkApp CLI** when writing about the CLI you use to create a zkApp for Mina Protocol. https://github.com/o1-labs/zkapp-cli
 
 # N
+
+## non-upgradeable
 
 ## npm
 
