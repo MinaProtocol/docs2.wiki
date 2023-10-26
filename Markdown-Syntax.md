@@ -5,7 +5,7 @@ The docs are written in Markdown `.mdx` files.
 Use short [descriptive link text](https://developers.google.com/style/link-text) that helps provide context for the material that you're linking to. For example, links to external URLs:
 
 ```markdown
-The Mina zkApp CLI makes it easy to follow recommended best practices by providing project scaffolding, including dependencies such as o1js, a test framework [Jest](https://jestjs.io/), code auto-formatting [Prettier](https://prettier.io/
+The zkApp CLI makes it easy to follow recommended best practices by providing project scaffolding, including dependencies such as o1js, a test framework [Jest](https://jestjs.io/), code auto-formatting [Prettier](https://prettier.io/
 ), linting [ES Lint](https://eslint.org/), and more.
 ```
 
@@ -21,6 +21,11 @@ Syntax for linking to headings within a doc page:
 See [Install Mina zkApp CLI](/zkapps/how-to-write-a-zkapp#install-mina-zkapp-cli)
 ```
 
+Syntax for linking to GitHub directories and files:
+
+- Use `tree` for directories: `[examples/zkapps/06-offchain-storage/contracts](https://github.com/o1-labs/docs2/tree/main/examples/zkapps/06-offchain-storage/offchain-storage-zkapp/contracts)`
+- Use `blob` for files: `[src/main.ts](https://github.com/o1-labs/docs2/blob/main/examples/zkapps/06-offchain-storage/offchain-storage-zkapp/contracts/src/main.ts)` 
+
 Markdown links work in different ways on our docs site. Although you can use a relative path, the preferred syntax is to use the file path after the base docs site URL. 
 
 Select the heading on the docs page to display the direct link in the web browser address bar. Copy the link after  `https://docs.minaprotocol.com/`. 
@@ -35,7 +40,7 @@ When you decide to use a callout, use one of the following notice types and this
   
 ```markdown
 :::info
-The SNARK-based system and sidecar are two different uptime tracking systems. The SNARK-based system will be replacing the sidecar system. Until further notice during this transition, it is required to run BOTH the SNARK-based system and sidecar on the same node for the current cycle.
+Events and actions are not stored in the ledger and exist only on the transaction.
 :::
 ```
 
@@ -98,7 +103,7 @@ Frontmatter (preferred method of promoting content other than `title` to top of 
 `sidebar_label: FAQ`
 
 Existing workaround May 2023 and earlier:
-Before Berkely hard fork, the goal was to show the Info (zkApp programmability not on on Mina Mainnet, only deployed to Berkeley Testnet) as the first thing that's shown on the page:
+Before Berkeley hard fork, the goal was to show the Info (zkApp programmability not on Mina Mainnet, only deployed to Berkeley Testnet) as the first thing that's shown on the page:
 use `hide_title: true` and rely on the `# Heading1` for the title
 
 Without `hide_title: true`, the title is shown first with the Info box below it. 
@@ -123,11 +128,35 @@ The first heading 1 in the content defines the sidebar text:
 
 - Introduce the command and then add the command in a code fence:
 
-  <img width="304" alt="image" src="https://user-images.githubusercontent.com/10067215/234672565-a4d202ac-cdac-452b-abf3-87e5185a2216.png">
+````markdown
+To compile the TypeScript code into JavaScript:
+
+```sh
+$ npm run build
+```
+````
 
 - To include the expected output of a command, add an introduction to the results, and then add the expected output in another code fence:
 
-  <img width="300" alt="image" src="https://user-images.githubusercontent.com/10067215/234673074-51406db0-1a61-4816-9de3-ba476799afd8.png">
+````markdown
+
+Try running this command again:
+
+```sh
+$ npm run build && node build/src/main.js
+```
+
+The expected output is:
+
+```sh
+> 01-hello-world@0.1.0 build
+> tsc
+
+o1js loaded
+state after init: 3
+Shutting down
+```
+````
 
 ## Adding images to docs
 
@@ -148,6 +177,7 @@ Use this syntax for the image and caption:
   </figcaption>
 </figure>
 ```
+
 ### Docs home page
 
 The source image for the docs home page is in `static/img/homepage/zkapp_developers.png`.
