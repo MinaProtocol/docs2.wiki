@@ -65,8 +65,6 @@ While Mina and its SDKs do support the memo field when sending a transaction, th
 ```markdown
 :::experimental
 The use of the ZkProgram API with recursion is experimental. This API may change. To learn more, see [Experimental Features](/zkapps/experimental).
-
-:::
 :::
 ```
 
