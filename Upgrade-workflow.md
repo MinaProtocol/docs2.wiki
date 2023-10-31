@@ -110,7 +110,7 @@ After you have pushed your changes to your forked repository, the next step is t
 
 6. Sync Your Fork:
 - After your pull request has been merged, make sure to sync your fork and local clone with the upstream repository to ensure you have the latest changes.
-- Follow the steps outlined in the previous sections of the guide to do this.
+- Follow the steps outlined in the [previous sections of the guide](https://github.com/o1-labs/docs2/wiki/Upgrade-workflow/_edit#pull-the-latest-changes) to do this.
 
 ## Pulling Specific Branches from a Contributor's Fork
 When working on a collaborative project using Git and GitHub, there might be a situation where you need to integrate changes from a specific branch of another contributor's fork into your current branch. This can help ensure compatibility and allow you to work with the most up-to-date version of the project.
