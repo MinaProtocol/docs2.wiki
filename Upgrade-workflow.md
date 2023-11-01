@@ -44,7 +44,7 @@ git checkout -b major-upgrade upstream/major-upgrade
 ```
 This command creates a new branch called `major-upgrade` in your local repository and sets it to track the major-upgrade branch from the upstream repository.
 
-## Pull the Latest Changes:
+## Pull the Latest Changes
 **Before pushing changes, you must pull the latest changes from the `major-upgrade` branch on the upstream repository.** This ensures that you are not missing any updates that have been made since you last pulled or cloned the repository.
 ```sh
 git pull upstream major-upgrade
