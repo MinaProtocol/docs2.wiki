@@ -30,6 +30,14 @@ Markdown links work in different ways on our docs site. Although you can use a r
 
 Select the heading on the docs page to display the direct link in the web browser address bar. Copy the link after  `https://docs.minaprotocol.com/`. 
 
+## Numbered steps
+
+To generate an ordered list, start each step with `1.` so that each step automatically increments numbering. Auto-numbering is respected only when the content under a step is indented (2 or 4 spaces; in IDE such as VS Code, press the tab key). 
+
+The indentation for numbered steps is required to position the content under each step and to keep the auto-numbering in step.
+
+Tip: Use `npm run dev` to see [local doc updates during development](https://github.com/o1-labs/docs2/blob/main/README.md#how-to-see-your-local-doc-updates-during-development).
+
 ## Callouts
 
 For general information and guidance on notice types, see [Notices](https://developers.google.com/style/notices).
