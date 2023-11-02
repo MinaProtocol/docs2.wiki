@@ -149,6 +149,10 @@ Use **MINA** for the token.
 
 The Mina CLI is installed when you [install Mina](https://docs.minaprotocol.com/node-operators/getting-started#installation). the primary way for users to interact with the Mina network. The Mina CLI is an ordinary application that runs the entire Mina blockchain, including (but not limited to) verifying zkApp execution proofs. The Mina CLI does not execute zkApps.
 
+## Mina Protocol
+
+Use **Mina Protocol**, not the Mina Protocol.
+
 ## Mina Signer
 
 ## zkApp CLI
