@@ -92,6 +92,8 @@ Fee payer account (no hyphen).
 
 # H
 
+## hexidecimal, hex
+
 # I
 
 # J
