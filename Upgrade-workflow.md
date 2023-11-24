@@ -2,7 +2,9 @@
 
 TLDR; The `major-upgrade` branch always has a deploy URL of the latest merged changes.
 
-To view your progress of all merged PRs into `major-upgrade`: https://docs2-git-major-upgrade-minadocs.vercel.app/
+To view your progress of all merged PRs into `major-upgrade:
+
+https://docs2-git-major-upgrade-minadocs.vercel.app/
 
 ## Node operator doc work by Mina Foundation for the major upgrade
 
