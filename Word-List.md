@@ -253,6 +253,10 @@ At O(1) Labs, request for comments (RFCs) manage planned changes and provide a c
 
 Use **section** to refer to a top-level section of the documentation, such as the [About Mina](https://docs.minaprotocol.com/about-mina/) section. 
 
+## simulated blockchain
+
+Use **simulated blockchain** for the local chain you use for testing on the Docker image pulled by the `zk lightnet start` command. 
+
 ## smart contract
 
 Use **smart contract** to refer to the code that is written with SnarkyJS. To refer to the UI + the smart contract, use [zkApp](#zkapp).
