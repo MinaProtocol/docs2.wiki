@@ -4,13 +4,13 @@ Tutorials are a series of guided steps for a zkApp developer to complete a speci
 
 ## Dependencies
 
-Each tutorial is tested for a specific version. Be sure to link to tutorials landing page for the requisites.
+Each tutorial is tested for a specific version. Be sure to link to [tutorials landing page](https://docs.minaprotocol.com/zkapps/tutorials) for the requisites.
 
 ## Audience
 
 Write for the zkApp developer audience using the second person pronoun "you":
 
-> This Hello World tutorial helps you get started with SnarkyJS, zkApps, and programming with zero-knowledge proofs.
+> This Hello World tutorial helps you get started with o1JS, zkApps, and programming with zero-knowledge proofs.
 > In this step-by-step tutorial, you learn to code a zkApp from start to finish.
 
 [Use second person](https://developers.google.com/style/person): "you" rather than "we."
@@ -25,7 +25,7 @@ Use [active voice](https://developers.google.com/style/voice): make clear who's 
 
 ## Code blocks
 
-Code blocks must be valid TypeScript code. See [Tutorial Runner](Tutorial-Runner).
+Code blocks must be valid TypeScript code. See [Tutorial Runner](Tutorial-Runner). The line numbers are being stripped from the docs so we don't want line number dependencies in tutorial runner.
 
 See [Markdown Syntax](Markdown-Syntax#code-blocks). 
 
