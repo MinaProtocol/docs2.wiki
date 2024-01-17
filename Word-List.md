@@ -143,6 +143,8 @@ Instead of:
 
 Use **Mina** for the network.
 
+## Mina nodes
+
 ## MINA
 
 Use **MINA** for the token.
