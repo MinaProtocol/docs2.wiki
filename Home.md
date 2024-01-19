@@ -1,6 +1,6 @@
 Technical documentation is a high-visibility interface with our community and our users. 
 
-Well-written docs help our users discover, understand, and use the Mina Protocol and SnarkyJS. 
+Well-written docs help our users discover, understand, and use the Mina Protocol and o1js. 
 
 Use our style guidance to ensure a consistent user experience:
 
