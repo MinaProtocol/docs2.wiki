@@ -76,6 +76,10 @@ Use:
 
 - In Mina zkApp CLI version 0.7.5 and earlier
 
+## ECDSA
+
+Before you use **ECDSA** as the acronym, spell it out on the first use on the page: **Elliptic Curve Digital Signature Algorithm (ECDSA)**.
+
 # F
 
 ## fee payer
@@ -104,6 +108,10 @@ Before you use **JS** as the acronym, spell it out on the first use on the page:
 
 # K
 
+## Keccak
+
+Keccak (SHA-3)
+
 ## key pair
 
 ## Kimchi
@@ -127,6 +135,10 @@ Instead of:
 
 # layer 1
 
+## Lightnet
+
+Use **Lightnet** (not "a Lightnet" or "the Lightnet").
+
 # M
 
 ## macOS
@@ -139,9 +151,11 @@ Instead of:
 
 ## Merkle mountain range
 
+## Mina Protocol
+
 ## Mina
 
-Use **Mina** for the network.
+Use **Mina network** and **Mina node**.
 
 ## Mina nodes
 
@@ -255,9 +269,11 @@ At O(1) Labs, request for comments (RFCs) manage planned changes and provide a c
 
 Use **section** to refer to a top-level section of the documentation, such as the [About Mina](https://docs.minaprotocol.com/about-mina/) section. 
 
-## simulated blockchain
+## SHA-2
 
-Use **simulated blockchain** for the local chain you use for testing on the Docker image pulled by the `zk lightnet start` command. 
+## local blockchain
+
+Use **local blockchain** for the local chain you use for testing on Lightnet launched by the `zk lightnet start` command. 
 
 ## smart contract
 
