@@ -6,12 +6,12 @@ Tip: Do not use "here" as link text.
 
 Follow these examples that use descriptive link text and link to external URLs:
 
-The zkApp CLI makes it easy to follow recommended best practices by providing project scaffolding, including dependencies such as o1js, a test framework [Jest](https://jestjs.io/), code auto-formatting [Prettier](https://prettier.io/
-), linting [ES Lint](https://eslint.org/), and more.
+Follow these examples that use descriptive link text and link to external URLs:
 
     ```markdown
-    The zkApp CLI makes it easy to follow recommended best practices by providing project scaffolding, including dependencies such as o1js, a test framework [Jest](https://jestjs.io/), code auto-formatting [Prettier](https://prettier.io/
-), linting [ES Lint](https://eslint.org/), and more.
+    a test framework [Jest](https://jestjs.io/)
+    code auto-formatting [Prettier](https://prettier.io/
+    linting [ES Lint](https://eslint.org/) 
     ```
 
 ## Links to internal URLs
