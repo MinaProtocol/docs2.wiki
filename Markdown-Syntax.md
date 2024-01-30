@@ -1,5 +1,52 @@
 The docs are written in Markdown `.mdx` files. 
 
+## Inline Code
+
+Use tick marks only for code literals, filenames, and directory paths. 
+
+- To mark text as inline code, use a pair of backticks: `code`. 
+
+## Code Blocks
+
+- Code blocks use syntax highlighting for the language as defined in the code fence. For TypeScript-specific code fences in tutorials, see [Tutorial Runner](tutorial-runner).
+- Type `$` at the beginning of the command line. On the published doc, the prompt is stripped by the copy-to-clipboard action. 
+
+- Introduce the command and then add the command in a code fence:
+
+````markdown
+To compile the TypeScript code into JavaScript:
+
+```sh
+$ npm run build
+```
+````
+
+- To include the expected output of a command, add an introduction to the results, and then add the expected output in another code fence:
+
+````markdown
+
+Try running this command again:
+
+```sh
+$ npm run build && node build/src/main.js
+```
+
+The expected output is:
+
+```sh
+> 01-hello-world@0.1.0 build
+> tsc
+
+o1js loaded
+state after init: 3
+Shutting down
+```
+````
+
+Use four backticks to preserve three backticks inside the code fence: 
+
+```` ```code``` ````, which renders as ```code```.
+
 ## Links
 
 Use short [descriptive link text](https://developers.google.com/style/link-text) that helps provide context for the material that you're linking to. For example, links to external URLs:
@@ -126,43 +173,6 @@ hide_title: true
 The first heading 1 in the content defines the sidebar text:
 
 `# Overview`
-
-## Code Blocks
-
-- Code blocks use syntax highlighting for the language as defined in the code fence. For TypeScript-specific code fences in tutorials, see [Tutorial Runner](tutorial-runner).
-- Type `$` at the beginning of the command line. On the published doc, the prompt is stripped by the copy-to-clipboard action. 
-
-- Introduce the command and then add the command in a code fence:
-
-````markdown
-To compile the TypeScript code into JavaScript:
-
-```sh
-$ npm run build
-```
-````
-
-- To include the expected output of a command, add an introduction to the results, and then add the expected output in another code fence:
-
-````markdown
-
-Try running this command again:
-
-```sh
-$ npm run build && node build/src/main.js
-```
-
-The expected output is:
-
-```sh
-> 01-hello-world@0.1.0 build
-> tsc
-
-o1js loaded
-state after init: 3
-Shutting down
-```
-````
 
 ## Adding images to docs
 
