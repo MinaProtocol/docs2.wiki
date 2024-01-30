@@ -28,6 +28,10 @@ Use `AccountUpdate` for the class in SnarkyJS that represents account update ins
 
 Use **account update** and **account update** as the technical term for a part of a Mina transaction when explaining our protocol.
 
+## archive node
+
+Do not capitalize.
+
 # B
 
 ## Base58
@@ -41,6 +45,10 @@ Use **Boolean** to refer to Boolean logic or Boolean algebra. Use **boolean** to
 ## Berkeley Testnet
 
 Use **Berkeley Testnet**. 
+
+## block producer
+
+Do not capitalize.
 
 # C
 
@@ -151,7 +159,9 @@ Use **Lightnet** (not "a Lightnet" or "the Lightnet").
 
 ## Merkle mountain range
 
-## Mina Protocol
+## mina daemon
+
+Do not enclose in tick marks. Do not capitalize.
 
 ## Mina
 
