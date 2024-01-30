@@ -4,7 +4,7 @@ The docs are written in Markdown `.mdx` files.
 
 Use tick marks only for code literals, filenames, and directory paths. 
 
-- To mark text as inline code, use a pair of backticks: `code`. 
+- To mark text as inline code, use a pair of backticks: ``` `code` ```. 
 
 ## Code Blocks
 
