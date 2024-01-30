@@ -47,37 +47,13 @@ Shutting down
 
 Use four backticks to preserve three backticks inside the code fence: 
 
-```` ```code``` ````, which renders as ```code```.
-
-## Links
-
-Use short [descriptive link text](https://developers.google.com/style/link-text) that helps provide context for the material that you're linking to. For example, links to external URLs:
-
 ```markdown
-The zkApp CLI makes it easy to follow recommended best practices by providing project scaffolding, including dependencies such as o1js, a test framework [Jest](https://jestjs.io/), code auto-formatting [Prettier](https://prettier.io/
-), linting [ES Lint](https://eslint.org/), and more.
+```` 
+```code``` 
+````
 ```
 
-Syntax for linking to other doc pages:
-
-```markdown
-See [how zkApps work](/zkapps/how-zkapps-work), [how to write a zkApp](/zkapps/how-to-write-a-zkapp), and [zkApps for Ethereum Developers](/zkapps/zkapps-for-ethereum-developers)
-```
-
-Syntax for linking to headings within a doc page:
-
-```markdown
-See [Install Mina zkApp CLI](/zkapps/how-to-write-a-zkapp#install-mina-zkapp-cli)
-```
-
-Syntax for linking to GitHub directories and files:
-
-- Use `tree` for directories: `[examples/zkapps/06-offchain-storage/contracts](https://github.com/o1-labs/docs2/tree/main/examples/zkapps/06-offchain-storage/offchain-storage-zkapp/contracts)`
-- Use `blob` for files: `[src/main.ts](https://github.com/o1-labs/docs2/blob/main/examples/zkapps/06-offchain-storage/offchain-storage-zkapp/contracts/src/main.ts)` 
-
-Markdown links work in different ways on our docs site. Although you can use a relative path, the preferred syntax is to use the file path after the base docs site URL. 
-
-Select the heading on the docs page to display the direct link in the web browser address bar. Copy the link after  `https://docs.minaprotocol.com/`. 
+to renders as ```code```.
 
 ## Numbered steps
 
