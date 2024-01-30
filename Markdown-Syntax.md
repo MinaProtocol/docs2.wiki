@@ -1,5 +1,7 @@
 The docs are written in Markdown `.mdx` files. 
 
+For link guidance, see [Links](https://github.com/o1-labs/docs2/wiki/Links).
+
 ## Inline Code
 
 Use tick marks only for code literals, filenames, and directory paths. 
@@ -238,64 +240,4 @@ import ResponsiveVideo from '@site/src/components/common/ResponsiveVideo';
 
 PR for the ResponsiveVideo component https://github.com/o1-labs/docs2/pull/427/. 
 
-## Adding links to Mina Protocol Discord
-
-Best practices for sharing links to Mina Protocol Discord.
-
-### Invite links to Mina Protocol Discord
-
-The official invite link for the Mina Protocol Discord is tracked with `https://bit.ly/MinaDiscord`. 
-
-It's okay to use:
-
-```markdown
-[Mina Protocol Discord](https://discord.gg/minaprotocol)
-```
-
-For MF tracking, use:
-
-```markdown
-[Mina Protocol Discord](https://bit.ly/MinaDiscord)
-```
-
-This URL resolves to `https://discord.com/invite/minaprotocol`.
-
-### Channel-specific links
-
-In the Discord app and [[Discord.com/app](http://discord.com/app)](http://discord.com/app) web browser UI:
-
-- Right-click a channel and select **Copy Link**.
-    
-The resulting shares of channel references are more uniform to share in the docs, Tweets, and other content. 
-
-Using these channel URLs has several nifty benefits:
-
-- Provides a consistent user experience
-- Masks the identity that is otherwise revealed when we "invite people" to a channel
-- Links do not expire
-    
-    For example, here's a direct link to the #zkapps-developers channel:
-    https://discord.com/channels/484437221055922177/915745847692636181
-    
-Add the link only to the channel name text as shown in the following example:
-
-### Example for #zkapps-developers
-
-```markdown
-Participate in the [#zkapps-developers](https://discord.com/channels/484437221055922177/915745847692636181) channel on Mina Protocol Discord.
-```
-
-### Popular channels
-
-```markdown
-[#announcements](https://discord.com/channels/484437221055922177/601171209287368715)
-[#delegation-program](https://discord.com/channels/484437221055922177/808895957978447882)
-[#grants](https://discord.com/channels/484437221055922177/727960609832042607) 
-[#ledger-hardware](https://discord.com/channels/484437221055922177/733755408161833040)
-[#mentor-nodes](https://discord.com/channels/484437221055922177/746316198806814760) 
-[#mainnet-block-producers](https://discord.com/channels/484437221055922177/799597981762453535) 
-[#security](https://discord.com/channels/484437221055922177/799979001585336331) 
-[#zkapps-developers](https://discord.com/channels/484437221055922177/915745847692636181) 
-[#zkapps-general](https://discord.com/channels/484437221055922177/910549624413102100)
-```
 
