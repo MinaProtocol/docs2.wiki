@@ -11,7 +11,7 @@ The zkApp CLI makes it easy to follow recommended best practices by providing pr
 ), linting [ES Lint](https://eslint.org/), and more.
 ```
 
-### Links to internal URLs
+## Links to internal URLs
 
 Markdown links work in different ways on our docs site. Although you can use a relative path, the preferred syntax is to use the file path after the base docs site URL, which simplifies maintenance.
 
@@ -39,7 +39,7 @@ These examples use the shortened internal URL for linking to other doc pages:
 See [how zkApps work](/zkapps/how-zkapps-work), [how to write a zkApp](/zkapps/how-to-write-a-zkapp), and [zkApps for Ethereum Developers](/zkapps/zkapps-for-ethereum-developers)
 ```
 
-## Syntax for linking to headings within a doc page:
+### Syntax for linking to headings within a doc page:
 
 ```markdown
 See [Install Mina zkApp CLI](/zkapps/how-to-write-a-zkapp#install-mina-zkapp-cli)
