@@ -6,11 +6,15 @@ Tip: Do not use "here" as link text.
 
 Follow these examples that use descriptive link text and link to external URLs:
 
-Follow these examples that use descriptive link text and link to external URLs:
-
     ```markdown
     a test framework [Jest](https://jestjs.io/)
-    code auto-formatting [Prettier](https://prettier.io/
+    ```
+
+    ```markdown
+    code auto-formatting [Prettier](https://prettier.io/ 
+    ```
+
+    ```markdown
     linting [ES Lint](https://eslint.org/) 
     ```
 
