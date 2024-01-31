@@ -281,6 +281,10 @@ Use **section** to refer to a top-level section of the documentation, such as th
 
 ## SHA-2
 
+## SHA-256
+
+## SHA-3
+
 ## local blockchain
 
 Use **local blockchain** for the local chain you use for testing on Lightnet launched by the `zk lightnet start` command. 
