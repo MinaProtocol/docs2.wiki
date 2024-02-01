@@ -321,6 +321,10 @@ Use to refer to the node that produces the proof.
 
 The ITN for MF hard fork. 
 
+## TradFi
+
+Before you use **TradFi** as the acronym, spell it out on the first use on the page: **traditional finance (TradFi)**.
+
 ## TypeScript
 
 Before you use **TS** as the acronym, spell it out on the first use on the page.
