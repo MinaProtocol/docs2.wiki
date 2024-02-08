@@ -34,3 +34,9 @@ As the central hub for all the information that users need to understand a proje
 - Code examples and how to run them
 
 Need inspiration? See [How to Write a Great README](https://www.appsmith.com/blog/write-a-great-readme).
+
+## zkApp tutorial examples
+
+Each zkApp tutorial that includes example code must have a README that fulfills the basic README requirements.
+
+For accuracy, after a tutorial is verified, be sure to update the verified information with the o1js release and the verified date.
