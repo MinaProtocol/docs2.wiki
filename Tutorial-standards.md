@@ -6,6 +6,15 @@ Tutorials are a series of guided steps for a zkApp developer to complete a speci
 
 Each tutorial is tested for a specific version. Be sure to link to [tutorials landing page](https://docs.minaprotocol.com/zkapps/tutorials) for the requisites.
 
+## Example code
+
+Create runnable example code for each tutorial in https://github.com/o1-labs/docs2/tree/main/examples/zkapps
+
+## README
+
+Create a README file for each tutorial in https://github.com/o1-labs/docs2/tree/main/examples/zkapps
+For README standards, use existing examples as models. For README guidance, see https://github.com/o1-labs/docs2/wiki/README-files 
+
 ## Audience
 
 Write for the zkApp developer audience using the second person pronoun "you":
