@@ -6,6 +6,8 @@ A good error message has three parts:
 2. Details on what caused the error and a solution, if possible
 3. Use the user's language
 
+Microcopy matters! Strive to use the language our developers use and make technical stuff as clear as we can.
+
 ## Writing guidance for error messages
 
 A well-written error message starts with a general statement of the problem and then gives a concise description of what went wrong. 
