@@ -30,21 +30,21 @@ This list covers important points. For more information about topics on the page
   Words to avoid: _now_, _new_, _soon_, _not yet_, _latest_, _future_, and _currently_.
 
 - Swap formal words for normal ones: 
-    Assistance - Help
-    Commence - Start
-    Enable - Let
-    Ensure - Make sure
-    Further - More
-    However - But  
-    In order to - To
-    Obtain - Get
-    Provide - Give
-    Query - Question
-    Request - Ask
-    Require - Need
-    Resolve - Fix
-    Therefore - So
-    Utilize - Use
+
+    - Assistance - Help
+    - Commence - Start
+    - Enable - Let
+    - Ensure - Make sure
+    - Further - More
+    - However - But  
+    - In order to - To
+    - Obtain - Get
+    - Provide - Give
+    - Request - Ask
+    - Require - Need
+    - Resolve - Fix
+    - Therefore - So
+    - Utilize - Use
 
 ### Language and Grammar
 
