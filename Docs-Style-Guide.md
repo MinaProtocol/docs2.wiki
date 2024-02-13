@@ -20,6 +20,15 @@ To ensure consistency in the documentation, be sure to follow the preferred usag
 
 This list covers important points. For more information about topics on the page, follow the links. As always, please ask if you have questions.
 
+### Language and Grammar
+
+- [Write for a global audience](https://developers.google.com/style/translation).
+- [Use second person](https://developers.google.com/style/person): "you" rather than "we."
+- [Use active voice](https://developers.google.com/style/voice): make clear who's performing the action.
+- [Use standard American spelling](https://developers.google.com/style/spelling) and punctuation.
+- [Use serial commas](https://developers.google.com/style/commas-serial).
+- In general, in cases where American spelling differs from Commonwealth/"British" spelling, use the American [spelling](https://developers.google.com/style/spelling).
+
 ### Tone and Content
 
 - [Be conversational and friendly](https://developers.google.com/style/tone) without being frivolous.
@@ -45,15 +54,6 @@ This list covers important points. For more information about topics on the page
     - Resolve - Fix
     - Therefore - So
     - Utilize - Use
-
-### Language and Grammar
-
-- [Write for a global audience](https://developers.google.com/style/translation).
-- [Use second person](https://developers.google.com/style/person): "you" rather than "we."
-- [Use active voice](https://developers.google.com/style/voice): make clear who's performing the action.
-- [Use standard American spelling](https://developers.google.com/style/spelling) and punctuation.
-- [Use serial commas](https://developers.google.com/style/commas-serial).
-- In general, in cases where American spelling differs from Commonwealth/"British" spelling, use the American [spelling](https://developers.google.com/style/spelling).
 
 ### Syntax Conventions
 
