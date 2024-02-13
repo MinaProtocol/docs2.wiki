@@ -28,24 +28,25 @@ This list covers important points. For more information about topics on the page
 - [Use short descriptive link text](https://developers.google.com/style/link-text) that helps provide context for the material that you're linking to.
 - Write [timeless documentation](https://developers.google.com/style/timeless-documentation) that avoids words and phrases that anchor the documentation to a point in time or assume knowledge of prior or future products and features. 
   Words to avoid: _now_, _new_, _soon_, _not yet_, _latest_, _future_, and _currently_.
+
 - Swap formal words for normal ones:
 
-  **Instead of | Use**
-    Assistance | Help
-    Commence | Start
-    Enable | Let
-    Ensure | Make sure
-    Further | More
-    However | But  
-    In order to | To
-    Obtain | Get
-    Provide | Give
-    Query | Question
-    Request | Ask
-    Require | Need
-    Resolve | Fix
-    Therefore | So
-    Utilize | Use
+  **Instead of - Use**
+    Assistance - Help
+    Commence - Start
+    Enable - Let
+    Ensure - Make sure
+    Further - More
+    However - But  
+    In order to - To
+    Obtain - Get
+    Provide - Give
+    Query - Question
+    Request - Ask
+    Require - Need
+    Resolve - Fix
+    Therefore - So
+    Utilize - Use
 
 ### Language and Grammar
 
