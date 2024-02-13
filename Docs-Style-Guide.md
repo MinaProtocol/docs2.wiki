@@ -29,6 +29,7 @@ This list covers important points. For more information about topics on the page
 - Write [timeless documentation](https://developers.google.com/style/timeless-documentation) that avoids words and phrases that anchor the documentation to a point in time or assume knowledge of prior or future products and features. 
   Words to avoid: _now_, _new_, _soon_, _not yet_, _latest_, _future_, and _currently_.
 - Swap formal words for normal ones:
+
   **Instead of | Use**
     Assistance | Help
     Commence | Start
