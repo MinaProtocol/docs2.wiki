@@ -94,9 +94,13 @@ Before you use **ECDSA** as the acronym, spell it out on the first use on the pa
 
 Fee payer account (no hyphen).
 
-## field
+## field element
 
-## field type
+Spell out "field element" in plain text when you refer to field elements in general. Use title case only when starting a sentence, otherwise, use lower case.
+
+## `Field`
+
+Use title case with code backticks (`Field`) when you refer to the class. 
 
 # G
 
