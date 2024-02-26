@@ -15,7 +15,14 @@ TLDR;
 1. All PRs for the major upgrade get merged into the `major-upgrade` branch.
 1. When it's time, a single PR that includes all of the updates gets merged into `main`.
 
-O(1) Labs looking into possible upstream automation to keep the `major-upgrade` branch current with `main`.
+To prepare for the `major-upgrade` to `main` docs PR merge, periodically merge the `main` branch into the `major-upgrade` branch:
+
+`git checkout main`
+`git pull`
+`git checkout major-upgrade`
+`git merge main`
+
+Goal: Keep the `major-upgrade` branch current with `main`.
 
 -------
 
