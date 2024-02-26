@@ -18,8 +18,11 @@ TLDR;
 To prepare for the `major-upgrade` to `main` docs PR merge, periodically merge the `main` branch into the `major-upgrade` branch:
 
 `git checkout main`
+
 `git pull`
+
 `git checkout major-upgrade`
+
 `git merge main`
 
 Goal: Keep the `major-upgrade` branch current with `main`.
