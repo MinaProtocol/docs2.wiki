@@ -13,4 +13,4 @@ To publish updates to the [o1js Reference docs](https://docs.minaprotocol.com/zk
 
 1. Submit the PR for approval by a code owner, and then merge the PR to publish the o1js Reference docs.
 
-On a related note, the o1js release schedule is every Tuesday on even weeks of the month. Be sure to kick off the workflow for each release. 
+On a related note, the o1js release schedule is every other Tuesday (cadence continues from Tuesday, March 5, and so on). Be sure to kick off the **o1js-API-Reference** action for each release. 
