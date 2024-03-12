@@ -6,9 +6,11 @@ Don't use images of text, code samples, or terminal output. Use actual text.
 
 For general guidance on images in docs, see [Diagrams, figures, and other images](https://developers.google.com/style/images).
 
-## Code samples
+## Screenshots
 
-Use a tool like https://carbon.now.sh/ to generate a clean terminal example. For usage, see https://carbon.now.sh/about. 
+Take a high-resolution screenshot. Make sure your device display resolution is set to its highest level. Avoid zooming in when taking the screenshot.
+
+To take a screen shot of terminal output and code samples, use a tool like https://carbon.now.sh/ to generate a clean terminal example. For usage, see https://carbon.now.sh/about. 
 
 For code samples, use [Code Blocks](https://github.com/o1-labs/docs2/wiki/Markdown-Syntax#code-blocks).
 
