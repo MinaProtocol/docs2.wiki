@@ -1,6 +1,7 @@
 The docs are written in Markdown `.mdx` files. 
 
 For link guidance, see [Links](https://github.com/o1-labs/docs2/wiki/Links).
+For image guidance, see [Images](https://github.com/o1-labs/docs2/wiki/Images).
 
 ## Inline Code
 
@@ -49,7 +50,9 @@ Use four backticks to preserve three backticks inside the code fence.
 
 ## Numbered steps
 
-To generate an ordered list, start each step with `1.` so that each step automatically increments numbering. Auto-numbering is respected only when the content under a step is indented (2 or 4 spaces; in IDE such as VS Code, press the tab key). 
+To generate an ordered list, start each step with `1.` so that each step automatically increments numbering. 
+
+Auto-numbering is respected only when the content under a step is indented (2 or 4 spaces; in IDE such as VS Code, press the tab key). 
 
 The indentation for numbered steps is required to position the content under each step and to keep the auto-numbering in step.
 
@@ -89,7 +92,7 @@ While Mina and its SDKs do support the memo field when sending a transaction, th
 
 ```markdown
 :::experimental
-The use of the ZkProgram API with recursion is experimental. This API may change. To learn more, see [Experimental Features](/zkapps/experimental).
+The use of the _not-production-ready feature_ is experimental and this _API/feature/whatsits_ may change. To learn more, see [Experimental Features](/zkapps/experimental).
 :::
 ```
 
@@ -142,33 +145,9 @@ hide_title: true
 
 The first heading 1 in the content defines the sidebar text:
 
-`# Overview`
+`# zkApps Overview`
 
-## Adding images to docs
-
-Add the .png or .jpg image file to the `/docs2/static/img` directory.
-
-Use this syntax for the image and caption:
-
-```markdown
-<figure>
-  <img
-    src="/img/2_zkApps_Examples.jpg"
-    alt="Example zkApp zero knowledge applications."
-    width="85%"
-  />
-  <figcaption>
-    zkApps are a great fit for applications that require proof that you have a
-    secret without revealing it to anyone.
-  </figcaption>
-</figure>
-```
-
-### Docs home page
-
-The source image for the docs home page is in `static/img/homepage/zkapp_developers.png`.
-
-The content on the docs home page https://github.com/o1-labs/docs2/blob/main/docs/welcome.mdx is rendered from a React component.
+Pro tip: Using a heading title like `Overview` is vague. Instead, make your heading unique to the docs to improve search results. 
 
 ## Adding files to docs
 
@@ -182,11 +161,11 @@ Add the file to the `static` directory and then use this syntax to link to the f
 
 ## Adding videos in docs
 
-Developers can experience up to a 50% productivity boost when documentation is up-to-date, detailed, reliable, and comes in different formats (docs + blogs, videos, forums. Source: [State of the Octoverse 2021](https://octoverse.github.com/2021/). Consider adding videos!
+Developers can experience up to a 50% productivity boost when documentation is up-to-date, detailed, reliable, and comes in different formats (docs + blogs, videos, forums. Source: [State of the Octoverse 2021](https://octoverse.github.com/2021/). Consider adding videos, especially explainer videos that are not version-bound.
 
 The ResponsiveVideo component improves UX and SEO, provides an optimal viewing experience across different devices, and ensures our embedded YouTube videos scale properly and maintain a mobile-friendly interface. 
 
-Easiest is to look at the Markdown syntax for working models, like [https://github.com/o1-labs/docs2/blob/main/docs/about-mina/what-are-zero-knowledge-proofs.mdx](https://github.com/o1-labs/docs2/blob/main/docs/about-mina/what-are-zero-knowledge-proofs.mdx) that embeds a video in  the [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs) page.
+The easiest way to link videos is to look at the Markdown syntax for working models, like [https://github.com/o1-labs/docs2/blob/main/docs/about-mina/what-are-zero-knowledge-proofs.mdx](https://github.com/o1-labs/docs2/blob/main/docs/about-mina/what-are-zero-knowledge-proofs.mdx) that embeds a video in the [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs) page.
 
 1. On a computer, go to the YouTube video you want to embed.
 
