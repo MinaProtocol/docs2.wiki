@@ -11,9 +11,9 @@ Test and verify the o1js version that is defined in the `package.json` file.
 For example, the [`package.json` file](https://github.com/o1-labs/docs2/blob/main/examples/zkapps/01-hello-world/package.json) for the Hello World tutorial:
 
 ```markdown
-`"peerDependencies": {
+"peerDependencies": {
     "o1js": "0.16.*"
-  } `
+  }
 ```
 
 Be sure to link to [tutorials landing page](https://docs.minaprotocol.com/zkapps/tutorials) for the requisites.
