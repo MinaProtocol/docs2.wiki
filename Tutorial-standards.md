@@ -26,8 +26,11 @@ For the future, we want to have a consistent entry point for each tutorial, like
 
 ## README
 
-Create a README file for each tutorial in https://github.com/o1-labs/docs2/tree/main/examples/zkapps
-For README standards, use existing examples as models. For README guidance, see https://github.com/o1-labs/docs2/wiki/README-files 
+Create a README file for each tutorial in the examples folder https://github.com/o1-labs/docs2/tree/main/examples/zkapps.
+
+For README standards, use existing examples as models. 
+
+For README guidance, see https://github.com/o1-labs/docs2/wiki/README-files.
 
 ## Audience
 
