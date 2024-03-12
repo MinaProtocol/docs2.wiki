@@ -4,11 +4,25 @@ Tutorials are a series of guided steps for a zkApp developer to complete a speci
 
 ## Dependencies
 
-Each tutorial is tested for a specific version. Be sure to link to [tutorials landing page](https://docs.minaprotocol.com/zkapps/tutorials) for the requisites.
+Each tutorial is tested for a specific version. 
+
+Test and verify the o1js version that is defined in the `package.json` file.
+
+For example, the [`package.json` file](https://github.com/o1-labs/docs2/blob/main/examples/zkapps/01-hello-world/package.json) for the Hello World tutorial:
+
+```markdown
+`"peerDependencies": {
+    "o1js": "0.16.*"
+  } `
+```
+
+Be sure to link to [tutorials landing page](https://docs.minaprotocol.com/zkapps/tutorials) for the requisites.
 
 ## Example code
 
-Create runnable example code for each tutorial in https://github.com/o1-labs/docs2/tree/main/examples/zkapps
+Create runnable example code for each tutorial in https://github.com/o1-labs/docs2/tree/main/examples/zkapps.
+
+For the future, we want to have a consistent entry point for each tutorial, like an `index.ts` file.
 
 ## README
 
@@ -30,11 +44,11 @@ Use [present tense](https://developers.google.com/style/tense) rather than futur
 
 ## Active voice
 
-Use [active voice](https://developers.google.com/style/voice): make clear who's performing the action.
+Use [active voice](https://developers.google.com/style/voice) to make clear who's performing the action.
 
 ## Code blocks
 
-Code blocks must be valid TypeScript code. See [Tutorial Runner](Tutorial-Runner). The line numbers are being stripped from the docs so we don't want line number dependencies in tutorial runner.
+Code blocks must be valid TypeScript code. See [Tutorial Runner](Tutorial-Runner). The line numbers are being stripped from the docs, so we don't want line number dependencies in tutorial runner.
 
 See [Markdown Syntax](Markdown-Syntax#code-blocks). 
 
