@@ -128,7 +128,7 @@ Keccak (SHA-3)
 
 ## Kimchi
 
-The proof system for Mina, Kimchi is the main machinery that generates the recursive proofs that keep the Mina blockchain small (about 22 KB). Kimchi is a zero-knowledge proof system that’s a variant of PLONK.
+The proof system for Mina, Kimchi is the main machinery that generates the recursive proofs that keep the Mina blockchain small (about 22 KB). Kimchi is a zero knowledge proof system that’s a variant of PLONK.
 
 # L
 
@@ -219,13 +219,13 @@ The Mina Protocol proof-of-stake (PoS) consensus mechanism.
 
 ## page
 
-Use **page** to refer to individual pages of the documentation, such as [What are Zero-Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs).
+Use **page** to refer to individual pages of the documentation, such as [What are Zero Knowledge Proofs?](https://docs.minaprotocol.com/about-mina/what-are-zero-knowledge-proofs).
 
 ## payout rewards
 
 ## PLONK
 
-Permutations over Lagrange-bases for Oecumenical Noninteractive arguments of Knowledge (PLONK) is general-purpose zero-knowledge proof scheme.
+Permutations over Lagrange-bases for Oecumenical Noninteractive arguments of Knowledge (PLONK) is general-purpose zero knowledge proof scheme.
 
 ## Pickles
 
@@ -303,7 +303,7 @@ Do not use. Superseded by o1js product rename September 2023. [SnarkyJS is now o
 
 ## SNARK
 
-Use SNARK all upper case when you refer to the acronym that stands for zero-knowledge succinct non-interactive argument of knowledge. 
+Use SNARK all upper case when you refer to the acronym that stands for zero knowledge succinct non-interactive argument of knowledge. 
 
 ## SNARK proof
 
@@ -357,7 +357,7 @@ Use **verifier function** to describe the function that executes the custom logi
 
 ## zero knowledge
 
-Zero knowledge (zk) is a common noun and is capitalized only at the beginning of a sentence. In other instances, all letters are lowercase. Unless it conflicts with Mina branding, hyphenate zero-knowledge only when used as a modifier. 
+Zero knowledge (zk) is a common noun. The `Z` in zero is capitalized only at the beginning of a sentence. In other instances, all letters **zero knowledge** are lowercase. Unless it conflicts with Mina branding, do not hyphenate zero knowledge. 
 
 ## zero knowledge proof
 
